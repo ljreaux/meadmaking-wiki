@@ -62,7 +62,7 @@ Have fun!
 
 [Historical Recipes](/recipes/historical), translated by /u/ralfv
 
-Close English translations of medieval and early modern mead recipes (c. 1350–1581). Start with the historical introduction for context on reading the original methods and how these differ from modern recipes.
+Medieval and early modern mead recipes (c. 1350–1700), translated into English or edited from English originals. Includes selected recipes and a wider collection organized by book. Start with the historical introduction for context on reading the original methods and how these differ from modern recipes.
 
 ### Other
 
