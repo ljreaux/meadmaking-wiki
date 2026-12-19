@@ -1,9 +1,9 @@
 ---
-title: The Chur Cookbook (Churer Kochbuch), Chur (Graubünden), 1559 (core; additions up to the late 17th century)
-description: 2 mead recipes from Chur Cookbook, 1559 (core; additions up to the late 17th century), in English translation
+title: "1559 · The Chur Cookbook (Churer Kochbuch)"
+description: "2 mead recipes from Chur Cookbook, 1559 (core; additions up to the late 17th century), in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 16th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

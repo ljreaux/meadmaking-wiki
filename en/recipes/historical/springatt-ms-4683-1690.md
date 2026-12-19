@@ -1,9 +1,9 @@
 ---
-title: Frances Springatt's recipe book, Wellcome MS.4683 (England, from 1686)
-description: 3 mead recipes from Springatt MS.4683, from 1686, with notes for mead makers
+title: "1690 · Frances Springatt's recipe book, Wellcome MS.4683"
+description: "3 mead recipes from Springatt MS.4683, from 1686, with notes for mead makers"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

@@ -1,9 +1,9 @@
 ---
-title: Hannah Woolley, The Queen-like Closet (London, 1670)
-description: One mead recipe from Woolley, 1670, with notes for mead makers
+title: "1670 · Hannah Woolley, The Queen-like Closet"
+description: "One mead recipe from Woolley, 1670, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

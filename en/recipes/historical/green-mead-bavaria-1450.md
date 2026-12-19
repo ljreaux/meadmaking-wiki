@@ -1,9 +1,9 @@
 ---
-title: Green Mead from Young Bees' Honey (Bavaria, mid-15th c.)
+title: "1450 · Green Mead from Young Bees' Honey (Bavaria)"
 description: Pale mead from the honey of young bees, without colouring
 published: true
 date: 2026-10-19T18:34:01.337Z
-tags: historical, traditional
+tags: historical, traditional, 15th-century
 editor: markdown
 dateCreated: 2026-10-19T18:33:49.789Z
 ---

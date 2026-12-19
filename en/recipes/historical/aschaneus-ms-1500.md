@@ -1,9 +1,9 @@
 ---
-title: Swedish mead and travel notes (Aschaneus manuscript), Sweden, c. 1500
-description: One mead recipe from Aschaneus MS, c. 1500, in English translation
+title: "1500 · Swedish mead and travel notes (Aschaneus manuscript)"
+description: "One mead recipe from Aschaneus MS, c. 1500, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, braggot, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

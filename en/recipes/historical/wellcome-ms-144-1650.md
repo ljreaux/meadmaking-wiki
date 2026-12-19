@@ -1,9 +1,9 @@
 ---
-title: Recipe book, Wellcome MS.144 (England, c. 1650 to 1731)
-description: 6 mead recipes from Wellcome MS.144, c. 1650 to 1731, with notes for mead makers
+title: "1650 · Recipe book, Wellcome MS.144"
+description: "6 mead recipes from Wellcome MS.144, c. 1650 to 1731, with notes for mead makers"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

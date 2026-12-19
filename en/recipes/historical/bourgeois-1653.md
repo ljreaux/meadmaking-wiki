@@ -1,9 +1,9 @@
 ---
-title: Bourgeois, Recueil des secrets (Paris, 1653)
-description: 3 mead recipes from Bourgeois, 1653, in English translation
+title: "1653 · Bourgeois, Recueil des secrets"
+description: "3 mead recipes from Bourgeois, 1653, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

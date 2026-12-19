@@ -1,9 +1,9 @@
 ---
-title: Joseph Du Chesne (Quercetanus), Pharmacopoea dogmaticorum restituta (Frankfurt am Main (author in Paris), 1607)
-description: 2 mead recipes from Du Chesne, 1607, in English translation
+title: "1607 · Joseph Du Chesne (Quercetanus), Pharmacopoea dogmaticorum restituta"
+description: "2 mead recipes from Du Chesne, 1607, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

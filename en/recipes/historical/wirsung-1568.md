@@ -1,9 +1,9 @@
 ---
-title: Christoph Wirsung, Medicine Book (Arzneibuch), Heidelberg (Electoral Palatinate), 1568
-description: 5 mead recipes from Wirsung, 1568, in English translation
+title: "1568 · Christoph Wirsung, Medicine Book (Arzneibuch)"
+description: "5 mead recipes from Wirsung, 1568, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, pyment, hopped, 16th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

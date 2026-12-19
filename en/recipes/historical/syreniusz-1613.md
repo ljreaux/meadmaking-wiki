@@ -1,9 +1,9 @@
 ---
-title: Szymon Syreński, Herbal (Zielnik), Kraków, 1613
-description: 9 mead recipes from Syreniusz, 1613, in English translation
+title: "1613 · Szymon Syreński, Herbal (Zielnik)"
+description: "9 mead recipes from Syreniusz, 1613, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, pyment, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

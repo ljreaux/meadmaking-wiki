@@ -1,9 +1,9 @@
 ---
-title: Bernard G. Penot, Tractatus varii (Frankfurt am Main (author from Port-Sainte-Marie, Aquitaine), 1594)
-description: 2 mead recipes from Penot, 1594, in English translation
+title: "1594 · Bernard G. Penot, Tractatus varii"
+description: "2 mead recipes from Penot, 1594, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, hopped, 16th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

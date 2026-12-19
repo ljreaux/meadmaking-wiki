@@ -1,9 +1,9 @@
 ---
-title: Medical book, Wellcome MS.MSL.136 (England, mid-15th century)
-description: 3 mead recipes from Wellcome MS.MSL.136, mid-15th century, with notes for mead makers
+title: "1450 · Medical book, Wellcome MS.MSL.136"
+description: "3 mead recipes from Wellcome MS.MSL.136, mid-15th century, with notes for mead makers"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

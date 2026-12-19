@@ -1,9 +1,9 @@
 ---
-title: Serres, Le Théâtre d'agriculture (France (Vivarais/Paris), 1605)
-description: 4 mead recipes from Serres, 1605, in English translation
+title: "1605 · Serres, Le Théâtre d'agriculture"
+description: "4 mead recipes from Serres, 1605, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, hopped, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

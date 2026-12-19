@@ -1,9 +1,9 @@
 ---
-title: The Mleczko convolute (Lithuania), Grand Duchy of Lithuania (Mir, Chołopienicze), c. 1630
-description: 2 mead recipes from Mleczko, c. 1630, in English translation
+title: "1630 · The Mleczko convolute (Lithuania)"
+description: "2 mead recipes from Mleczko, c. 1630, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, hopped, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

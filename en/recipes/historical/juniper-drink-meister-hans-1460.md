@@ -1,9 +1,9 @@
 ---
-title: Juniper and Zedoary Small Mead (Master Hans, 1460)
+title: "1460 · Juniper and Zedoary Small Mead (Master Hans)"
 description: Juniper-berry water sweetened with honey or sugar, fermented in a pitched cask
 published: true
 date: 2026-10-19T18:33:57.487Z
-tags: historical, metheglin
+tags: historical, metheglin, 15th-century
 editor: markdown
 dateCreated: 2026-10-19T18:33:55.481Z
 ---

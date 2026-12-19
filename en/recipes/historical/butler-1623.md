@@ -1,9 +1,9 @@
 ---
-title: Charles Butler, The Feminine Monarchie (England (Hampshire; printed in London), 1623)
-description: 5 mead recipes from Butler, 1623, with notes for mead makers
+title: "1623 · Charles Butler, The Feminine Monarchie"
+description: "5 mead recipes from Butler, 1623, with notes for mead makers"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

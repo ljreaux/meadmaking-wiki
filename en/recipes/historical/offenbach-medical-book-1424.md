@@ -1,9 +1,9 @@
 ---
-title: Medical book of Johannes Offenbach (Berlin, Ms. germ. oct. 477), Area around Beßlich on the Rhine, 1424-1427
-description: One mead recipe from Offenbach Medical Book, 1424-1427, in English translation
+title: "1424 · Medical book of Johannes Offenbach (Berlin, Ms. germ. oct. 477)"
+description: "One mead recipe from Offenbach Medical Book, 1424-1427, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, melomel, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

@@ -1,9 +1,9 @@
 ---
-title: John Worlidge, Vinetum Britannicum (England, 1676)
-description: 5 mead recipes from Worlidge, 1676, with notes for mead makers
+title: "1676 · John Worlidge, Vinetum Britannicum"
+description: "5 mead recipes from Worlidge, 1676, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, melomel, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

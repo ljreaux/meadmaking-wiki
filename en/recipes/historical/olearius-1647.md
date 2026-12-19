@@ -1,9 +1,9 @@
 ---
-title: Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (report from Schleswig-Holstein), 1647
-description: One mead recipe from Olearius, 1647, in English translation
+title: "1647 · Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise)"
+description: "One mead recipe from Olearius, 1647, in English translation"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, melomel, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

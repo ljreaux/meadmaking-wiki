@@ -1,9 +1,9 @@
 ---
-title: W. M., The Compleat Cook (London, 1658)
-description: One mead recipe from Compleat Cook, 1658, with notes for mead makers
+title: "1658 · W. M., The Compleat Cook"
+description: "One mead recipe from Compleat Cook, 1658, with notes for mead makers"
 published: true
-date: 2026-12-19T22:01:37.528Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
