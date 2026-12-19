@@ -12,7 +12,7 @@ dateCreated: 2026-10-19T18:33:33.676Z
 
 (translated by u/ralfv)
 
-These are mead recipes from German and French manuscripts and printed books, written between about 1350 and 1581, translated into English as closely as the originals allow. Read this page before you brew one of them. It explains what you are looking at and what the yeast of the time could actually do.
+These are mead recipes from manuscripts and printed books written between about 1350 and 1700, from England, the German-speaking lands, France, Spain, the Low Countries, Sweden, Poland, Lithuania and Russia, translated into English as closely as the originals allow. Recipes from books that were written in English keep their original wording, with modernized spelling. Read this page before you brew one of them. It explains what you are looking at and what the yeast of the time could actually do.
 
 ***
 
@@ -123,8 +123,59 @@ How to read the translations:
 - Old words without a clear English equivalent are kept in *italics* and explained in the Notes.
 - Each page ends with a link to the original scan and transcription.
 
+### More recipes, book by book
+
+The recipes above were picked one by one. The pages below bring in the rest: every mead recipe we have translated so far, one page per book, in the order of the book. Each recipe comes with notes on old words, brewing notes and, for most of them (162 of 228), a table of rough starting gravities. Books in English keep their own wording, with modernized spelling and metric amounts added.
+
+A few are borderline cases, such as cherry wines made with honey, a honey kvass or a honey drink brewed with ale.
+
+Date | Book | Origin | Mead recipes | Page
+---|---|---|---|---
+14th century | English composite volume with the Tractatus de Magnete | England | 2 | [page](/recipes/historical/tractatus-miscellany-1350)
+end of the 14th / beginning of the 15th century | Salzburg medical book (M I 89) | Bavarian-speaking region (place of origin unknown); now Universitätsbibliothek Salzburg | 1 | [page](/recipes/historical/salzburg-medical-book-1400)
+early 15th century | Medical miscellany, Wellcome MS.550 | England | 3 | [page](/recipes/historical/wellcome-ms-550-1410)
+1424-1427 | Medical book of Johannes Offenbach (Berlin, Ms. germ. oct. 477) | Area around Beßlich on the Rhine | 1 | [page](/recipes/historical/offenbach-medical-book-1424)
+2nd quarter of the 15th century | Alsatian household book (Wolfenbüttel, Cod. Guelf. 16.17 Aug. 4°) | Probably Strasbourg | 1 | [page](/recipes/historical/alsatian-household-book-1430)
+first half of the 15th century | Salzburg dietary guide after Anthimus | Place of origin unknown | 1 | [page](/recipes/historical/salzburg-dietary-guide-1430)
+mid-15th century | Medical book, Wellcome MS.MSL.136 | England | 3 | [page](/recipes/historical/wellcome-ms-msl-136-1450)
+c. 1500 | Swedish mead and travel notes (Aschaneus manuscript) | Sweden | 1 | [page](/recipes/historical/aschaneus-ms-1500)
+1535 | Concordia of the Barcelona apothecaries (Concordie pharmacopolarum Barcinonensium) | Barcelona, Catalonia | 1 | [page](/recipes/historical/concordie-barcelona-1535)
+1555 | Olaus Magnus, History of the Northern Peoples | Rome (subject: Scandinavia, Poland, Lithuania) | 4 | [page](/recipes/historical/olaus-magnus-1555)
+1559 (core; additions up to the late 17th century) | The Chur Cookbook (Churer Kochbuch) | Chur (Graubünden) | 2 | [page](/recipes/historical/chur-cookbook-1559)
+1562 | Walther Hermann Ryff, Confect oder Latwergen büchlin | Strasbourg | 1 | [page](/recipes/historical/ryff-1562)
+1568 | Christoph Wirsung, Medicine Book (Arzneibuch) | Heidelberg (Electoral Palatinate) | 5 | [page](/recipes/historical/wirsung-1568)
+c. 1580 | Johann Rasch, Wine Book (Weinbuch) | Vienna / Munich | 7 | [page](/recipes/historical/rasch-1580)
+1594 | Bernard G. Penot, Tractatus varii | Frankfurt am Main (author from Port-Sainte-Marie, Aquitaine) | 2 | [page](/recipes/historical/penot-1594)
+1594 | Plat, The Jewel House of Art and Nature | London | 2 | [page](/recipes/historical/plat-1594)
+1597 | Outgert Cluyt, Of Bees (Van de Byen) | Leiden (Holland) | 6 | [page](/recipes/historical/clutius-1597)
+1605 | Serres, Le Théâtre d'agriculture | France (Vivarais/Paris) | 4 | [page](/recipes/historical/serres-1605)
+1607 | Joseph Du Chesne (Quercetanus), Pharmacopoea dogmaticorum restituta | Frankfurt am Main (author in Paris) | 2 | [page](/recipes/historical/du-chesne-1607)
+17th century, additions up to the 18th century | The Recipe Book of Sarah Longe | England | 1 | [page](/recipes/historical/sarah-longe-1610)
+1613 | Szymon Syreński, Herbal (Zielnik) | Kraków | 9 | [page](/recipes/historical/syreniusz-1613)
+1623 | Charles Butler, The Feminine Monarchie | England (Hampshire; printed in London) | 5 | [page](/recipes/historical/butler-1623)
+c. 1625 | Catchmay, A booke of medicens | England | 1 | [page](/recipes/historical/catchmay-1625)
+c. 1630 | The Mleczko convolute (Lithuania) | Grand Duchy of Lithuania (Mir, Chołopienicze) | 2 | [page](/recipes/historical/mleczko-1630)
+1634 | Thomas Moufet, Theatre of Insects (Insectorum theatrum) | London | 8 | [page](/recipes/historical/moufet-1634)
+1637 | Angelus Sala, Saccharologia | Mecklenburg (printed in Rostock) | 3 | [page](/recipes/historical/sala-1637)
+1647 | Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise) | Moscow (account printed in Schleswig-Holstein) | 1 | [page](/recipes/historical/olearius-1647)
+17th century (ed. 1867) | Domostroi (Household Order) | Muscovite Russia | 8 | [page](/recipes/historical/domostroi-1650)
+17th century | L. Cromwell's cookbook (Folger Shakespeare Library) | England | 5 | [page](/recipes/historical/l-cromwell-1650)
+c. 1650 to 1731 | Recipe book, Wellcome MS.144 | England | 6 | [page](/recipes/historical/wellcome-ms-144-1650)
+1653 | Bourgeois, Recueil des secrets | Paris | 3 | [page](/recipes/historical/bourgeois-1653)
+1655 | Hartlib, The Reformed Common-Wealth of Bees | London | 3 | [page](/recipes/historical/hartlib-1655)
+1658 | W. M., The Compleat Cook | London | 1 | [page](/recipes/historical/compleat-cook-1658)
+1660 | Johann Rudolph Glauber, Reicher Schatz- und Sammelkasten | Amsterdam (German-language print) | 1 | [page](/recipes/historical/glauber-1660)
+1669 | Kenelm Digby, The Closet Opened | London | 101 | [part 1](/recipes/historical/digby-1669-part-1) · [part 2](/recipes/historical/digby-1669-part-2) · [part 3](/recipes/historical/digby-1669-part-3) · [part 4](/recipes/historical/digby-1669-part-4) · [part 5](/recipes/historical/digby-1669-part-5)
+1670 | Hannah Woolley, The Queen-like Closet | London | 1 | [page](/recipes/historical/woolley-1670)
+1676 | John Worlidge, Vinetum Britannicum | England | 5 | [page](/recipes/historical/worlidge-1676)
+1682 | Wolf Helmhard von Hohberg, Georgica Curiosa | Lower Austria (printed in Nuremberg) | 5 | [page](/recipes/historical/hohberg-1682)
+from 1686 | Frances Springatt's recipe book, Wellcome MS.4683 | England | 3 | [page](/recipes/historical/springatt-ms-4683-1690)
+1695 | Johann Hermann von Neidenburg, The Livonian Countryman (Lieffländischer Landman) | Livonia (Riga) | 2 | [page](/recipes/historical/hermann-1695)
+1698 | Christoph Weigel, Die Haupt-Stände | Nuremberg (printed in Regensburg) | 1 | [page](/recipes/historical/weigel-1698)
+c. 1690–1710 | Receipt book, Wellcome MS.4054 | England | 4 | [page](/recipes/historical/wellcome-ms-4054-1700)
+
 ***
 
 ### Sources and licensing
 
-The translations come from [fyndling.de](https://fyndling.de), a project translating historical cookbooks, and are licensed CC BY-NC-SA 4.0 like the rest of this wiki. Each page credits the transcription the translation was made from. The original-language texts, German translations, facsimiles and a fuller commentary are on fyndling.de (in German; Google Translate does a decent job).
+The translations come from [fyndling.de](https://fyndling.de), a project translating historical cookbooks, and are licensed CC BY-NC-SA 4.0 like the rest of this wiki. Each page credits the transcription the translation was made from. The original-language texts, facsimiles and the full commentary are on fyndling.de, and every recipe there also has an English page; each recipe on these wiki pages links to it.
