@@ -1,9 +1,9 @@
 ---
-title: Hopped Red Mead (Nuremberg, c. 1389)
+title: "1389 · Hopped Red Mead (Nuremberg)"
 description: Hopped mead with a warm-room starter and caramelized honey for colour
 published: true
 date: 2026-10-19T18:33:54.574Z
-tags: historical, bochet, metheglin
+tags: historical, bochet, metheglin, hopped, 14th-century
 editor: markdown
 dateCreated: 2026-10-19T18:33:52.645Z
 ---

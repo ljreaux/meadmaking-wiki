@@ -1,9 +1,9 @@
 ---
-title: Salzburg dietary guide after Anthimus (Place of origin unknown, first half of the 15th century)
-description: One mead recipe from Salzburg Dietary Guide, first half of the 15th century, in English translation
+title: "1430 · Salzburg dietary guide after Anthimus"
+description: "One mead recipe from Salzburg Dietary Guide, first half of the 15th century, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

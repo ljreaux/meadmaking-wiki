@@ -1,9 +1,9 @@
 ---
-title: Nutmeg and Cinnamon Mead (Ludwig Neer, 1543)
+title: "1543 · Nutmeg and Cinnamon Mead (Ludwig Neer)"
 description: Light mead with nutmeg and cinnamon
 published: true
 date: 2026-10-19T18:34:09.476Z
-tags: historical, metheglin
+tags: historical, metheglin, 16th-century
 editor: markdown
 dateCreated: 2026-10-19T18:34:07.421Z
 ---

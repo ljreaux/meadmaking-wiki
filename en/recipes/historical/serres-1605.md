@@ -1,9 +1,9 @@
 ---
-title: Serres, Le Théâtre d'agriculture (France (Vivarais/Paris), 1605)
-description: 4 mead recipes from Serres, 1605, in English translation
+title: "1605 · Serres, Le Théâtre d'agriculture"
+description: "4 mead recipes from Serres, 1605, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, hopped, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -206,7 +206,7 @@ Assumptions: in the first row honey and water are measured in the same measure b
 
 #### Commentary
 
-Serres places the artificial malvasia immediately after the [hypocras](https://fyndling.de/recipes/ser-007/) and himself calls it an invention: no grape wine of Candia, but one made from honey. The same imitation appears as early as 1594 in Hugh Plat, who likewise puts an [artificial malvasia from honey](https://fyndling.de/recipes/pla-003/) in the sun for three months and tops it up, on the advice of an English traveller and with less honey to the water. Hohberg expressly takes over Serres’ version in 1682 in the _Georgica curiosa_ ([Malvasia from honey](https://fyndling.de/recipes/hoh-004/)).
+Serres places the artificial malvasia immediately after the [hypocras](https://fyndling.de/rezepte/ser-007/) and himself calls it an invention: no grape wine of Candia, but one made from honey. The same imitation appears as early as 1594 in Hugh Plat, who likewise puts an [artificial malvasia from honey](https://fyndling.de/rezepte/pla-003/) in the sun for three months and tops it up, on the advice of an English traveller and with less honey to the water. Hohberg expressly takes over Serres’ version in 1682 in the _Georgica curiosa_ ([Malvasia from honey](https://fyndling.de/rezepte/hoh-004/)).
 
 ### Hydromel with brandy, long-keeping
 

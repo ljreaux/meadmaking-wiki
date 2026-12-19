@@ -1,9 +1,9 @@
 ---
-title: Noble Mead, Boiled Down by a Third (Lake Constance, c. 1450)
+title: "1450 · Noble Mead, Boiled Down by a Third (Lake Constance)"
 description: Plain honey-and-water mead on a commercial scale, boiled down by a third
 published: true
 date: 2026-10-19T18:34:03.255Z
-tags: historical, traditional
+tags: historical, traditional, 15th-century
 editor: markdown
 dateCreated: 2026-10-19T18:34:01.350Z
 ---

@@ -1,9 +1,9 @@
 ---
-title: Blackberry Honey Wine, Boiled Twice (Küchenmeisterei, c. 1487)
+title: "1487 · Blackberry Honey Wine, Boiled Twice (Küchenmeisterei)"
 description: Honey, blackberries and wine boiled together and fermented twice
 published: true
 date: 2026-10-19T18:33:39.826Z
-tags: historical, melomel, pyment
+tags: historical, melomel, pyment, 15th-century
 editor: markdown
 dateCreated: 2026-10-19T18:33:37.856Z
 ---

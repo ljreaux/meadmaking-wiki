@@ -1,9 +1,9 @@
 ---
-title: Catchmay, A booke of medicens (England, c. 1625)
-description: One mead recipe from Catchmay, c. 1625, with notes for mead makers
+title: "1625 · Catchmay, A booke of medicens"
+description: "One mead recipe from Catchmay, c. 1625, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -139,7 +139,7 @@ Assumptions: honey and decoction are measured in the same measure, so the questi
 
 The recipe is on page 51 of Frances Catchmay's medicinal recipe book, between three distilled waters (cinnamon, rosemary, balm) and a rose oil. The quantities presuppose a household with its own brewery: two hundred gallons of water or more in the brewing kettle, the yeast by the gallon. In the margin, in italic script, is the note that the roots of many of these herbs are best, and above the line, in the same hand, calamus is added.
 
-The same recipe appears as “my Lady Winwoods Metheglin” in a second English manuscript (Folger Shakespeare Library, V.a.8): the same gathering time, largely the same herbs, two hundred gallons of water, three hours' boiling, the cleansing sieve, two days' standing, one gallon of yeast. There less honey goes in, one gallon to four or to three gallons of liquor. Which of the two versions is closer to the common source cannot be said from the texts alone. Catchmay's herb list is longer and in each of its three groups roughly alphabetical. Digby's [“Tun of Metheglin”](https://fyndling.de/recipes/dig-008/) works with many of the same herbs, the same brewing kettle and the same cleansing sieve, but with comb honey stirred in cold.
+The same recipe appears as “my Lady Winwoods Metheglin” in a second English manuscript (Folger Shakespeare Library, V.a.8): the same gathering time, largely the same herbs, two hundred gallons of water, three hours' boiling, the cleansing sieve, two days' standing, one gallon of yeast. There less honey goes in, one gallon to four or to three gallons of liquor. Which of the two versions is closer to the common source cannot be said from the texts alone. Catchmay's herb list is longer and in each of its three groups roughly alphabetical. Digby's [“Tun of Metheglin”](https://fyndling.de/rezepte/dig-008/) works with many of the same herbs, the same brewing kettle and the same cleansing sieve, but with comb honey stirred in cold.
 
 The entry closes with “Probatum est”, the formula of attestation with which medicinal and household books mark tested recipes.
 

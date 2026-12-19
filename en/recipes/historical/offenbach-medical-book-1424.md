@@ -1,9 +1,9 @@
 ---
-title: Medical book of Johannes Offenbach (Berlin, Ms. germ. oct. 477), Area around Beßlich on the Rhine, 1424-1427
-description: One mead recipe from Offenbach Medical Book, 1424-1427, in English translation
+title: "1424 · Medical book of Johannes Offenbach (Berlin, Ms. germ. oct. 477)"
+description: "One mead recipe from Offenbach Medical Book, 1424-1427, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, melomel, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -80,9 +80,9 @@ Assumptions: honey and trodden cherries are measured by the same measure, the me
 
 #### Commentary
 
-The Latin marginal rubric “Ad faciendum vinum cerasatum” is in another hand; the German text says _kyrßwyn_ and itself explains the “large cherries” as amarelles. Rasch describes the same connection around 1580: the people “am Reinſtraum” call all wines made from amarelles and sour cherries cherry wine ([ras-075](https://fyndling.de/recipes/ras-075/)). The manuscript comes from the area around Beßlich on the Rhine.
+The Latin marginal rubric “Ad faciendum vinum cerasatum” is in another hand; the German text says _kyrßwyn_ and itself explains the “large cherries” as amarelles. Rasch describes the same connection around 1580: the people “am Reinſtraum” call all wines made from amarelles and sour cherries cherry wine ([ras-075](https://fyndling.de/rezepte/ras-075/)). The manuscript comes from the area around Beßlich on the Rhine.
 
-Cherry wine with honey also appears in the 15th century in the Elsässisches Hausbuch ([wo2-014](https://fyndling.de/recipes/wo2-014/)) and in the Codex Donaueschingen 792 ([d792-002](https://fyndling.de/recipes/d792-002/)), later in Rasch ([ras-090](https://fyndling.de/recipes/ras-090/)); related is the sour cherry wine made from trodden sour cherries with Honigseim in the Salzburger Arztbuch ([sb1-004](https://fyndling.de/recipes/sb1-004/)). This entry goes its own way: it takes a third as much honey, the two household books half. It pours in the honey boiling like the Codex Donaueschingen, has two servants stir until it is cold and then one servant stir for an hour daily for 4 to 5 days. It gives no quantities of spices and no time in the cask; instead it closes with the sentence that the wine gets better with age.
+Cherry wine with honey also appears in the 15th century in the Elsässisches Hausbuch ([wo2-014](https://fyndling.de/rezepte/wo2-014/)) and in the Codex Donaueschingen 792 ([d792-002](https://fyndling.de/rezepte/d792-002/)), later in Rasch ([ras-090](https://fyndling.de/rezepte/ras-090/)); related is the sour cherry wine made from trodden sour cherries with Honigseim in the Salzburger Arztbuch ([sb1-004](https://fyndling.de/rezepte/sb1-004/)). This entry goes its own way: it takes a third as much honey, the two household books half. It pours in the honey boiling like the Codex Donaueschingen, has two servants stir until it is cold and then one servant stir for an hour daily for 4 to 5 days. It gives no quantities of spices and no time in the cask; instead it closes with the sentence that the wine gets better with age.
 
 ### Credits
 

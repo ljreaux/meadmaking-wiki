@@ -1,9 +1,9 @@
 ---
-title: Buolach's Spiced Cherry Mead (Rottweil, c. 1450)
+title: "1450 · Buolach's Spiced Cherry Mead (Rottweil)"
 description: Honey and unfermented cherry juice, spiced in the cask
 published: true
 date: 2026-10-19T18:33:45.895Z
-tags: historical, melomel, metheglin
+tags: historical, melomel, metheglin, 15th-century
 editor: markdown
 dateCreated: 2026-10-19T18:33:43.777Z
 ---

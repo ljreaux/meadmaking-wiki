@@ -1,9 +1,9 @@
 ---
-title: Kenelm Digby, The Closet Opened (London, 1669), part 5 of 5
-description: 17 mead recipes from Digby, 1669, with notes for mead makers
+title: "1669 · Kenelm Digby, The Closet Opened (5/5)"
+description: "17 mead recipes from Digby, 1669, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, melomel, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -121,13 +121,13 @@ And having done working, stop it up close, as you do new beer, and lay salt upon
 
 **Reference quantity.** “To every Gallon” appears only with the honey. Digby gives herbs, roots, spices and yeast as fixed quantities, without saying for how many gallons they apply. The size of the runlet is also missing.
 
-**Roots.** They are cut open, freed of the pith, washed and scraped. Digby also asks for the pith to be taken out of roots [elsewhere](https://fyndling.de/recipes/dig-080/); he gives no reason.
+**Roots.** They are cut open, freed of the pith, washed and scraped. Digby also asks for the pith to be taken out of roots [elsewhere](https://fyndling.de/rezepte/dig-080/); he gives no reason.
 
 **Egg test.** Digby names no coin or other measure here; the egg only has to be borne. Since the amount of honey is fixed beforehand, only boiling can bring the liquor to that point. No boiling time is given in the text. Digby also does not mention straining; according to the wording, herbs, roots and spices stay in the liquor.
 
 **Yeast and fermentation.** The yeast goes only into the cold liquor. After that it is skimmed once more and put into the cask; how much time passes in between, Digby does not say. The end of fermentation is recognised by the fact that it no longer works; no duration is given in the text, nor any storage time or racking off the lees.
 
-**Salt.** The last sentence belongs to the sealing. In other recipes Digby seals the cask with clay and salt, [once expressly to keep it moist](https://fyndling.de/recipes/dig-072/), or lays [bay salt and saltpetre on a cloth](https://fyndling.de/recipes/dig-015/) over the cask. Here he names only the salt, without clay and without cloth.
+**Salt.** The last sentence belongs to the sealing. In other recipes Digby seals the cask with clay and salt, [once expressly to keep it moist](https://fyndling.de/rezepte/dig-072/), or lays [bay salt and saltpetre on a cloth](https://fyndling.de/rezepte/dig-015/) over the cask. Here he names only the salt, without clay and without cloth.
 
 **For mead makers: the numbers**
 
@@ -145,7 +145,7 @@ Assumptions: honey and water are in the same system of measure (a quart is a qua
 
 #### Commentary
 
-The heading names no source person, only “To make Meath”, the same heading as the [Met mit Ale](https://fyndling.de/recipes/dig-082/) a few pages earlier. Despite herbs, roots and spices, Digby calls the drink Meath, not Metheglin. Asparagus roots occur as an ingredient in his book only here.
+The heading names no source person, only “To make Meath”, the same heading as the [Met mit Ale](https://fyndling.de/rezepte/dig-082/) a few pages earlier. Despite herbs, roots and spices, Digby calls the drink Meath, not Metheglin. Asparagus roots occur as an ingredient in his book only here.
 
 ### Metheglin with rosemary and ginger, flour and bran on top
 
@@ -417,7 +417,7 @@ This mead will be drinkable when it is a fortnight or three weeks old.
 - ***Gallon*:** English measure of volume, in German Gallone. Digby does not say which gallon he means: the wine gallon held about 3.8 litres, the ale gallon about 4.6 litres. Here it cancels out, because honey and water are given in the same measure.
 - ***Meath*:** Digby's word for **mead**; in the same recipe he also writes “Mead”. Despite the herbs and spices, he does not call this preparation metheglin here.
 - ***Sack*:** A strong white wine from Spain or the Canaries (sherry type). What is meant is the wine, not a bag.
-- ***the heart*:** The inside of the root. Probably the same as the pith that Digby calls “pith” [for the same roots](https://fyndling.de/recipes/dig-087/).
+- ***the heart*:** The inside of the root. Probably the same as the pith that Digby calls “pith” [for the same roots](https://fyndling.de/rezepte/dig-087/).
 - ***Canvas-bag*:** A bag of coarse cloth. Ludwig 1706 explains “canvas” as coarse unbleached packing linen.
 
 #### Brewing notes
@@ -428,7 +428,7 @@ This mead will be drinkable when it is a fortnight or three weeks old.
 
 **Boiling.** The honey dissolves in the warm water taken off the fire; only with the herbs does everything go back on the fire. Digby mentions the half hour twice, but gives no reason. The skimming removes whatever rises. By straining at once, the herbs do not stay longer in the liquor; pouring it off when cold leaves the sediment behind.
 
-**Two barms.** The first is mixed into the cold liquor and skimmed off after three or four days, the second is only poured on. Digby gives neither its amount nor its purpose. [A neighbouring recipe](https://fyndling.de/recipes/dig-090/) likewise skims off the barm for four days, but does not set on fresh.
+**Two barms.** The first is mixed into the cold liquor and skimmed off after three or four days, the second is only poured on. Digby gives neither its amount nor its purpose. [A neighbouring recipe](https://fyndling.de/rezepte/dig-090/) likewise skims off the barm for four days, but does not set on fresh.
 
 **Spice bag and maturing.** When the bag goes into the mead is shown only by the order in the text. Of a cask, of bunging, of racking off or of taking out the bag, nothing is said here. The maturing time of a fortnight or three weeks is the only indication of the end.
 
@@ -571,7 +571,7 @@ This is Sir Edward Bainton's receipt, which my Lord of Portland (who gave it me)
 
 #### Brewing notes
 
-**What is it?** A metheglin, that is, a mead flavoured with herbs and spices, made in three stages: first a decoction of herbs, flowers and seeds, then the honey added according to the egg test, finally ale-barm and a bag of spices in the barrel. Digby's [white metheglin with herbs and musk](https://fyndling.de/recipes/dig-020/) has almost the same set of herbs and the same procedure.
+**What is it?** A metheglin, that is, a mead flavoured with herbs and spices, made in three stages: first a decoction of herbs, flowers and seeds, then the honey added according to the egg test, finally ale-barm and a bag of spices in the barrel. Digby's [white metheglin with herbs and musk](https://fyndling.de/rezepte/dig-020/) has almost the same set of herbs and the same procedure.
 
 **Twice on the fire.** For the first boiling only herbs, seeds and mace are in the water, for three quarters of an hour. This is the only time given in the recipe. By straining, the herbs are removed before the honey is added. For the second boiling the scum is the measure: boil as long as it rises. That it is skimmed off is not stated expressly, but is likely.
 

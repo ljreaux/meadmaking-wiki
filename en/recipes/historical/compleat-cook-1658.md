@@ -1,9 +1,9 @@
 ---
-title: W. M., The Compleat Cook (London, 1658)
-description: One mead recipe from Compleat Cook, 1658, with notes for mead makers
+title: "1658 · W. M., The Compleat Cook"
+description: "One mead recipe from Compleat Cook, 1658, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -16,7 +16,9 @@ dateCreated: 2026-12-19T19:46:01.869Z
 
 **Source:** W. M., The Compleat Cook, London, 1658.
 
-**Language:** English (London 1658); by W. M., companion to The Queens Closet Opened
+**Language:** English (London 1658); W. M., companion to The Queens Closet Opened
+
+The drinks and possets from The Compleat Cook, the small cookbook printed in London in 1658 for Nathaniel Brook as part of The Queens Closet Opened: the Earl of Arundel's posset, an almond caudle, three sack possets, Master Rudstone's posset, a syllabub with cider and a metheglin of herb decoction and honey fermented with ale yeast.
 
 The book is in English already. The text below keeps the original wording wherever a modern reader understands it: spelling and punctuation are modernized, and only words nobody knows today are replaced. Amounts are given metric first, with the old measure in brackets.
 
@@ -102,4 +104,4 @@ The recipe is on pages 94 and 95 of the _Compleat Cook_ (London 1658), whose aut
 
 Edited text, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Text: Project Gutenberg #10520, corrected against the print.
 
-*Book overview (German): [fyndling.de/rezepte/quellen/compleat_cook](https://fyndling.de/rezepte/quellen/compleat_cook/).*
+*Book overview: [fyndling.de/recipes/sources/compleat_cook](https://fyndling.de/recipes/sources/compleat_cook/).*

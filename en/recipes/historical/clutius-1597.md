@@ -1,9 +1,9 @@
 ---
-title: Outgert Cluyt, Of Bees (Van de Byen), Leiden (Holland), 1597
-description: 6 mead recipes from Clutius, 1597, in English translation
+title: "1597 · Outgert Cluyt, Of Bees (Van de Byen)"
+description: "6 mead recipes from Clutius, 1597, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, 16th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -99,19 +99,19 @@ Then let it cool, put it into the casks and set it to ferment. Add beer yeast to
 
 - ***deelen ofte ſtopen*:** **Teile oder Stoop** (parts or Stoop): two names for the same quantity. The Stoop is a measure of capacity for liquids, so the recipe means volume, not weight. A Middle Dutch mead recipe also measures the water in Stoop (MNW, “seem”). The ratio is what counts.
 - ***Seem*:** Honey. Kiliaan (1599) equates “seem” and “honigh”; Clutius puts the word beside virgin honey. In German it corresponds to Honigseim.
-- ***ſpeceryen*:** [Spices](https://fyndling.de/rezepte/grundlagen/#gewuerze){auto}. The sentence names none; it refers back to the [first mead recipe](https://fyndling.de/recipes/clu-016/).
+- ***ſpeceryen*:** [Spices](https://fyndling.de/rezepte/grundlagen/#gewuerze){auto}. The sentence names none; it refers back to the [first mead recipe](https://fyndling.de/rezepte/clu-016/).
 
 #### Brewing notes
 
-**What is it?** The second mead of the chapter. The [first recipe](https://fyndling.de/recipes/clu-016/) works with the rinsing water from the honeycomb; here the honey is measured out: 10 parts to 90 parts water, boiled down to 80, set with beer yeast when cold.
+**What is it?** The second mead of the chapter. The [first recipe](https://fyndling.de/rezepte/clu-016/) works with the rinsing water from the honeycomb; here the honey is measured out: 10 parts to 90 parts water, boiled down to 80, set with beer yeast when cold.
 
 **Boiling and skimming.** The text does not require a honey that has been clarified beforehand. What rises during boiling is taken off in the kettle.
 
-**Number against egg.** Clutius gives two end points side by side: 80 Stoop “or about that much”, and the floating egg. The print clearly has 90, 10 and 80. By the calculation below, however, the two do not fit together, for in Digby the egg rises only in a [much stronger mixture](https://fyndling.de/recipes/dig-101/). Clutius does not resolve this. The next honey water in the book takes [one part honey to six parts water](https://fyndling.de/recipes/clu-018/). Whether the number or the egg is meant to apply here remains open.
+**Number against egg.** Clutius gives two end points side by side: 80 Stoop “or about that much”, and the floating egg. The print clearly has 90, 10 and 80. By the calculation below, however, the two do not fit together, for in Digby the egg rises only in a [much stronger mixture](https://fyndling.de/rezepte/dig-101/). Clutius does not resolve this. The next honey water in the book takes [one part honey to six parts water](https://fyndling.de/rezepte/clu-018/). Whether the number or the egg is meant to apply here remains open.
 
 Modern note, not in Clutius: the numbers give around 1.05, so about 8 % alcohol if fermented dry. A fresh egg is denser; it floats only from about 1.085, and in the hot liquor later still. Anyone who boils down to that point reaches it only at about half the quantity and has a clearly stronger mead. An old egg is lighter and floats earlier, so the test then says little. So decide on one of the two and measure with a must hydrometer.
 
-**Fermentation.** The text itself names the yeast, and it goes only into the cold liquor. By modern understanding the boiled liquor no longer brings any fermentable yeast with it. “Overgaen” means to run over: the impurity is to come out at the top until it is clear. Only the [first recipe](https://fyndling.de/recipes/clu-016/) describes the procedure: the cask is topped up again and again, that is, kept full to the brim, and closed tight only when nothing is working any more. The “Another” presumably takes this for granted here. It is the opposite of headspace.
+**Fermentation.** The text itself names the yeast, and it goes only into the cold liquor. By modern understanding the boiled liquor no longer brings any fermentable yeast with it. “Overgaen” means to run over: the impurity is to come out at the top until it is clear. Only the [first recipe](https://fyndling.de/rezepte/clu-016/) describes the procedure: the cask is topped up again and again, that is, kept full to the brim, and closed tight only when nothing is working any more. The “Another” presumably takes this for granted here. It is the opposite of headspace.
 
 **Spices.** The back-reference probably aims at the same recipe: a little cinnamon, ginger, nutmegs, cloves and the like, tied in a small cloth. Clutius gives no quantities there either.
 
@@ -133,7 +133,7 @@ Assumptions: honey and water are measured in the same volume measure, so the siz
 
 #### Commentary
 
-In the print the heading is only “Een ander”. The two kinds of mead, from [the first recipe](https://fyndling.de/recipes/clu-016/) and from this one, are base material in Clutius: the [quince honey water](https://fyndling.de/recipes/clu-018/) is boiled “als boven”, and the [red honey water](https://fyndling.de/recipes/clu-019/) expressly takes “vande Meede vande twee ſoorten hier boven verhaelt”.
+In the print the heading is only “Een ander”. The two kinds of mead, from [the first recipe](https://fyndling.de/rezepte/clu-016/) and from this one, are base material in Clutius: the [quince honey water](https://fyndling.de/rezepte/clu-018/) is boiled “als boven”, and the [red honey water](https://fyndling.de/rezepte/clu-019/) expressly takes “vande Meede vande twee ſoorten hier boven verhaelt”.
 
 ### Wine-like honey water with quince juice
 
@@ -303,9 +303,9 @@ This wine is very beneficial to women who cannot get their monthly courses prope
 
 #### Brewing notes
 
-**What is it?** Finished [mead](https://fyndling.de/recipes/clu-017/) in which wormwood steeps. Nothing is boiled, and nothing is added apart from the wormwood. It is called “wine” nonetheless: Kiliaan lists the “alssen-wijn” as _Absinthites_. Grape wine does not appear in the text here.
+**What is it?** Finished [mead](https://fyndling.de/rezepte/clu-017/) in which wormwood steeps. Nothing is boiled, and nothing is added apart from the wormwood. It is called “wine” nonetheless: Kiliaan lists the “alssen-wijn” as _Absinthites_. Grape wine does not appear in the text here.
 
-**Second sort.** The book describes two meads earlier; the [red honey water](https://fyndling.de/recipes/clu-019/) speaks of the “twee ſooꝛten hier boven verhaelt”. By order, the second sort would be the [measured mead](https://fyndling.de/recipes/clu-017/), not the one made from the [rinsing water](https://fyndling.de/recipes/clu-016/). Clutius does not say so explicitly. Its strength determines that of the wormwood wine, so there is no separate calculation here.
+**Second sort.** The book describes two meads earlier; the [red honey water](https://fyndling.de/rezepte/clu-019/) speaks of the “twee ſooꝛten hier boven verhaelt”. By order, the second sort would be the [measured mead](https://fyndling.de/rezepte/clu-017/), not the one made from the [rinsing water](https://fyndling.de/rezepte/clu-016/). Clutius does not say so explicitly. Its strength determines that of the wormwood wine, so there is no separate calculation here.
 
 **Little cloth and squeezing.** The cloth holds the broken wormwood together, and the daily squeezing presses out what it has soaked up. The text does not say whether the cloth hangs or lies, or whether the vessel stands closed. It assumes that the cloth comes out before the clearing.
 
@@ -317,7 +317,7 @@ This wine is very beneficial to women who cannot get their monthly courses prope
 
 #### Commentary
 
-Immediately after this entry Clusius, in the dialogue, praises the drinks for meals, banquets and illness. Clutius replies that, for brevity, he has reported the compositions, which could be varied in many ways, in only one way each, and that a householder can go by these. The closing sentence about other herbs fits this. [Rumpolt](https://fyndling.de/recipes/rum-1986/) knows a wormwood wine made on grape wine, likewise hung in.
+Immediately after this entry Clusius, in the dialogue, praises the drinks for meals, banquets and illness. Clutius replies that, for brevity, he has reported the compositions, which could be varied in many ways, in only one way each, and that a householder can go by these. The closing sentence about other herbs fits this. [Rumpolt](https://fyndling.de/rezepte/rum-1986/) knows a wormwood wine made on grape wine, likewise hung in.
 
 ### Credits
 

@@ -1,9 +1,9 @@
 ---
-title: Johann Hermann von Neidenburg, The Livonian Countryman (Lieffländischer Landman), Livonia (Riga), 1695
-description: 2 mead recipes from Hermann, 1695, in English translation
+title: "1695 · Johann Hermann von Neidenburg, The Livonian Countryman (Lieffländischer Landman)"
+description: "2 mead recipes from Hermann, 1695, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, braggot, hopped, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -141,7 +141,7 @@ The chapter “Vom Mäht-Brauen” in the _Lieffländischen Landman_ (Riga 1695)
 
 #### Brewing notes
 
-**What is it?** A beer-based mead: malt is mashed in the vat as in beer brewing and lautered over straw, the wort is strengthened with honey to taste, boiled with hops and then fermented in the barrel as in the [first mead of the chapter](https://fyndling.de/recipes/her-001/). Present-day mead makers would call such a malt-and-honey drink braggot; Hermann calls it strong mead.
+**What is it?** A beer-based mead: malt is mashed in the vat as in beer brewing and lautered over straw, the wort is strengthened with honey to taste, boiled with hops and then fermented in the barrel as in the [first mead of the chapter](https://fyndling.de/rezepte/her-001/). Present-day mead makers would call such a malt-and-honey drink braggot; Hermann calls it strong mead.
 
 **The hot stones.** Mashing is done in the vat, not in the kettle; the heat is therefore supplied by the stones. They go in as soon as the mash is so thin that it can boil in it, and it is only to boil up briefly. How the stones are heated Hermann does not say; he takes it as known. Today the mash can be heated more simply in a pot. Whoever recreates the stones: stones heated in the fire can burst.
 
@@ -159,7 +159,7 @@ The chapter “Vom Mäht-Brauen” in the _Lieffländischen Landman_ (Riga 1695)
 
 #### Commentary
 
-The second kind of mead in Hermann's chapter “Vom Mäht-Brauen”. The basis here is not honey water but a malt wort, and Hermann expressly ties the procedure to beer brewing: the straw goes on the strainer, “wie man Bier zu brauen pfleget”. He introduces the stones with the definite article and without explanation, as if the reader knew boiling with stones from brewing. For yeast, fermentation and racking he refers with “wie obengedacht” to the [first mead of the chapter](https://fyndling.de/recipes/her-001/). He gives no quantity of honey.
+The second kind of mead in Hermann's chapter “Vom Mäht-Brauen”. The basis here is not honey water but a malt wort, and Hermann expressly ties the procedure to beer brewing: the straw goes on the strainer, “wie man Bier zu brauen pfleget”. He introduces the stones with the definite article and without explanation, as if the reader knew boiling with stones from brewing. For yeast, fermentation and racking he refers with “wie obengedacht” to the [first mead of the chapter](https://fyndling.de/rezepte/her-001/). He gives no quantity of honey.
 
 ### Credits
 

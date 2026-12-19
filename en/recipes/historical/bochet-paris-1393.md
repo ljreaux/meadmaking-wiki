@@ -1,9 +1,9 @@
 ---
-title: Spiced Bochet (Paris, c. 1393)
+title: "1393 · Spiced Bochet (Paris)"
 description: Caramelized-honey mead with spices from Le Ménagier de Paris
 published: true
 date: 2026-10-19T18:33:42.818Z
-tags: historical, bochet
+tags: historical, bochet, 14th-century
 editor: markdown
 dateCreated: 2026-10-19T18:33:40.755Z
 ---

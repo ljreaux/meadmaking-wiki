@@ -1,9 +1,9 @@
 ---
-title: Receipt book, Wellcome MS.4054 (England, c. 1690–1710)
-description: 4 mead recipes from Wellcome MS.4054, c. 1690–1710, with notes for mead makers
+title: "1700 · Receipt book, Wellcome MS.4054"
+description: "4 mead recipes from Wellcome MS.4054, c. 1690–1710, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, braggot, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

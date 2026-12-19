@@ -1,9 +1,9 @@
 ---
-title: Rose and Laurel Berry Mead (Marx Rumpolt, 1581)
+title: "1581 · Rose and Laurel Berry Mead (Marx Rumpolt)"
 description: Rose-petal mead coloured with caramelized honey, with crushed laurel berries
 published: true
 date: 2026-10-19T18:34:06.416Z
-tags: historical, bochet, metheglin
+tags: historical, bochet, metheglin, 16th-century
 editor: markdown
 dateCreated: 2026-10-19T18:34:04.182Z
 ---

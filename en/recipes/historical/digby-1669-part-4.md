@@ -1,9 +1,9 @@
 ---
-title: Kenelm Digby, The Closet Opened (London, 1669), part 4 of 5
-description: 21 mead recipes from Digby, 1669, with notes for mead makers
+title: "1669 · Kenelm Digby, The Closet Opened (4/5)"
+description: "21 mead recipes from Digby, 1669, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, braggot, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -213,7 +213,7 @@ The whites of eggs named above are a fit proportion for about 40 or 50 l (10 or 
 
 #### Commentary
 
-The heading names no authority, only “An Excellent Metheglin”. Sassafras otherwise appears in the volume only in the herb list of the [Countess of Dorset's metheglin](https://fyndling.de/recipes/dig-055/). The almost identical [“Receipt”](https://fyndling.de/recipes/dig-083/) has “Saxafrage” at this point.
+The heading names no authority, only “An Excellent Metheglin”. Sassafras otherwise appears in the volume only in the herb list of the [Countess of Dorset's metheglin](https://fyndling.de/rezepte/dig-055/). The almost identical [“Receipt”](https://fyndling.de/rezepte/dig-083/) has “Saxafrage” at this point.
 
 ### White Mead with Marjoram and Thyme
 
@@ -541,13 +541,13 @@ The same recipe appears a second time in the book, almost word for word (first p
 
 **The quantities.** The text measures the plants only against each other, not against the water. How many handfuls go to about 4 l (a gallon), it does not say. The amounts of water for the individual boilings are also missing.
 
-**The boiling down.** The end point depends on the colour; the text gives no boiling times. That the earlier waters are thrown away appears only in the [short version](https://fyndling.de/recipes/dig-029/); here it says merely “this water”. Digby gives no reason for the procedure.
+**The boiling down.** The end point depends on the colour; the text gives no boiling times. That the earlier waters are thrown away appears only in the [short version](https://fyndling.de/rezepte/dig-029/); here it says merely “this water”. Digby gives no reason for the procedure.
 
 **The honey.** Here two measures stand side by side, the measure of capacity and the egg test. What applies when they do not agree, the text does not say. The working together is manual work and not yet fermentation; Digby names no tool.
 
 **The clearing.** Egg white and shells boil with it, and the straining afterwards holds back what has gathered. Digby does not give a reason for the step.
 
-**The fermentation.** Egg white, barm and flour are beaten together. That the mixture goes into the barrel is not stated here but with the [Countess of Dorset](https://fyndling.de/recipes/dig-055/). Without the addition the mead ferments with the barrel yeast, the yeast established in the wood of a barrel used repeatedly for mead or wine; the addition is only meant to make it drinkable sooner. How long the mead ferments and how one recognises the end, the text does not say. It also remains open whether “it” in “to keep it moist” means the seal or the mead.
+**The fermentation.** Egg white, barm and flour are beaten together. That the mixture goes into the barrel is not stated here but with the [Countess of Dorset](https://fyndling.de/rezepte/dig-055/). Without the addition the mead ferments with the barrel yeast, the yeast established in the wood of a barrel used repeatedly for mead or wine; the addition is only meant to make it drinkable sooner. How long the mead ferments and how one recognises the end, the text does not say. It also remains open whether “it” in “to keep it moist” means the seal or the mead.
 
 **For mead makers: the figures**
 
@@ -565,7 +565,7 @@ Assumptions: honey and water are in the same system of measure (a quart is a qua
 
 #### Commentary
 
-The recipe appears several times in the volume: with a longer list of herbs under the [Countess of Dorset](https://fyndling.de/recipes/dig-055/) and in [another “Receipt”](https://fyndling.de/recipes/dig-083/), with five herbs in a [short version](https://fyndling.de/recipes/dig-029/). Only this version gives a sixteenth of a handful as the proportion of the plants.
+The recipe appears several times in the volume: with a longer list of herbs under the [Countess of Dorset](https://fyndling.de/rezepte/dig-055/) and in [another “Receipt”](https://fyndling.de/rezepte/dig-083/), with five herbs in a [short version](https://fyndling.de/rezepte/dig-029/). Only this version gives a sixteenth of a handful as the proportion of the plants.
 
 ### Metheglin with a spice bag at the tap-hole
 
@@ -1273,7 +1273,7 @@ One of several recipes in this collection with the plain heading “To make Meat
 - ***Sweet-bryar*:** Sweet briar or eglantine (Rosa rubiginosa), not bramble. Digby names no part of the plant here.
 - ***Peny-royal*:** Pennyroyal (Mentha pulegium). It contains pulegone and is regarded today as unsafe; when re-making the recipe it is better left out.
 - ***Eringo-roots*:** Roots of eryngo (Ludwig 1706: “eringo, mannstreu”).
-- ***Sinacle*:** Sanicle: the sister versions [dig-055](https://fyndling.de/recipes/dig-055/) and [dig-072](https://fyndling.de/recipes/dig-072/) write “Sanicle” at this point (Ludwig 1706: “sanickel”).
+- ***Sinacle*:** Sanicle: the sister versions [dig-055](https://fyndling.de/rezepte/dig-055/) and [dig-072](https://fyndling.de/rezepte/dig-072/) write “Sanicle” at this point (Ludwig 1706: “sanickel”).
 - ***Roman-worm-wood*:** Roman wormwood, a species of wormwood. Digby does not name the exact species.
 - ***Philipendula*:** Ludwig 1706 translates “filipendula, rother steinbrech” (red saxifrage); what is probably meant is dropwort (Filipendula vulgaris). Digby names no more precise species.
 - ***as will bear an Egg*:** The egg test: the liquor is rich enough in honey when an egg floats in it. Digby gives no coin measure here.
@@ -1283,19 +1283,19 @@ One of several recipes in this collection with the plain heading “To make Meat
 
 **What is it?** A mead whose flavour comes from a herb decoction and a bag of spices in the cask. The herbs do not ferment with it: they are boiled out beforehand, and only the strained last water receives the honey. Of the 23 plants Digby requires only as many as you care to put in.
 
-**The boiling.** The end is judged by colour; the text gives no boiling times. The quantities of water for the early boilings are also missing; only the about 70 l (eighteen gallons) of the last water are fixed. Whether the earlier waters are poured away this version does not say; the [short version](https://fyndling.de/recipes/dig-029/) states it expressly: “The first waters are thrown away.”
+**The boiling.** The end is judged by colour; the text gives no boiling times. The quantities of water for the early boilings are also missing; only the about 70 l (eighteen gallons) of the last water are fixed. Whether the earlier waters are poured away this version does not say; the [short version](https://fyndling.de/rezepte/dig-029/) states it expressly: “The first waters are thrown away.”
 
 **The honey.** The quantity is determined solely by the egg test, here without a coin measure. The working together is manual work, not yet fermentation; Digby names no tool.
 
-**The clearing.** Egg white and shells boil with it, then it is skimmed. This version gives no boiling time; the [version of the Countess of Dorset](https://fyndling.de/recipes/dig-055/) gives a quarter of an hour. Digby gives no reason for the step.
+**The clearing.** Egg white and shells boil with it, then it is skimmed. This version gives no boiling time; the [version of the Countess of Dorset](https://fyndling.de/rezepte/dig-055/) gives a quarter of an hour. Digby gives no reason for the step.
 
-**The fermentation.** Egg white, barm and wheat flour are beaten together and put into the cask, and only after that comes “let it work”. The text does not say how big the spoon is, how long it is until the cask is stopped, or what the sign of the end is. The [longer sister recipe](https://fyndling.de/recipes/dig-072/) gives as the purpose of the same mixture that the mead can be drunk soon; here, by contrast, six weeks in the cask and a month in the bottle follow.
+**The fermentation.** Egg white, barm and wheat flour are beaten together and put into the cask, and only after that comes “let it work”. The text does not say how big the spoon is, how long it is until the cask is stopped, or what the sign of the end is. The [longer sister recipe](https://fyndling.de/rezepte/dig-072/) gives as the purpose of the same mixture that the mead can be drunk soon; here, by contrast, six weeks in the cask and a month in the bottle follow.
 
 **In practice.** The text gives no time at the fire. The raw egg white goes into the boiled mixture, so use only fresh eggs and clean vessels. Modern advice, not in Digby: pennyroyal is regarded as unsafe (see note) and can be left out thanks to the free choice of herbs. If the mead goes on fermenting in the bottle, pressure builds up in tightly stopped bottles, and ordinary bottles can burst. Use pressure-resistant bottles (swing-top or sparkling-wine bottles), store them cool and open them carefully.
 
 #### Commentary
 
-This “Receipt” names no source. It agrees almost word for word with the [metheglin of the Countess of Dorset](https://fyndling.de/recipes/dig-055/). The difference lies in about 70 l instead of about 50 l (eighteen instead of twelve gallons) in the last water and in “Saxafrage” in place of “Sassafras”; the sealing with clay and salt and the closing remark on keeping are missing here. A [version with proportions](https://fyndling.de/recipes/dig-072/) and a [short one with five herbs](https://fyndling.de/recipes/dig-029/) are also in the volume. Digby names no effect of the plants here.
+This “Receipt” names no source. It agrees almost word for word with the [metheglin of the Countess of Dorset](https://fyndling.de/rezepte/dig-055/). The difference lies in about 70 l instead of about 50 l (eighteen instead of twelve gallons) in the last water and in “Saxafrage” in place of “Sassafras”; the sealing with clay and salt and the closing remark on keeping are missing here. A [version with proportions](https://fyndling.de/rezepte/dig-072/) and a [short one with five herbs](https://fyndling.de/rezepte/dig-029/) are also in the volume. Digby names no effect of the plants here.
 
 ### Metheglin with nutmeg and malt, second printing
 
@@ -1385,7 +1385,7 @@ Then put it into clean bottles that are thoroughly dry, rinsing first every bott
 
 **Spices.** Cloves and ginger do not go into the liquor but are counted out cold into each individual bottle. The text does not say whether the ginger is fresh or dried.
 
-**Fermentation.** Digby names no brewer's yeast and does not use the word “work”. In the honeycomb method the boiled liquor goes into a barrel and ferments there with the barrel's yeast: a barrel that is used again and again for mead or wine carries an established yeast in its wood. Over the many batches the strongly fermenting strains have prevailed in it, and they ferment the batch through reliably. The bottled drink involves no barrel: the liquor stands overnight in the earthen pot and then ferments in the bottles. The text does not say where the yeast comes from there. The light Metheglin in [dig-075](https://fyndling.de/recipes/dig-075/) is likewise put into very tightly stopped bottles without brewer's yeast.
+**Fermentation.** Digby names no brewer's yeast and does not use the word “work”. In the honeycomb method the boiled liquor goes into a barrel and ferments there with the barrel's yeast: a barrel that is used again and again for mead or wine carries an established yeast in its wood. Over the many batches the strongly fermenting strains have prevailed in it, and they ferment the batch through reliably. The bottled drink involves no barrel: the liquor stands overnight in the earthen pot and then ferments in the bottles. The text does not say where the yeast comes from there. The light Metheglin in [dig-075](https://fyndling.de/rezepte/dig-075/) is likewise put into very tightly stopped bottles without brewer's yeast.
 
 **Sparkling from the bottle.** The bottles are stopped very tightly while the drink is still fermenting. The carbon dioxide of this bottle fermentation cannot escape and stays in the drink; after ten or twelve days it is young and sparkling. The bottles are not filled too full because active fermentation foams up; a bottle filled to the brim would overflow.
 

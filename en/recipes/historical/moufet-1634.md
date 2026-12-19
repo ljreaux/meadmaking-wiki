@@ -1,9 +1,9 @@
 ---
-title: Thomas Moufet, Theatre of Insects (Insectorum theatrum), London, 1634
-description: 8 mead recipes from Moufet, 1634, in English translation
+title: "1634 · Thomas Moufet, Theatre of Insects (Insectorum theatrum)"
+description: "8 mead recipes from Moufet, 1634, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, pyment, braggot, hopped, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -16,7 +16,9 @@ dateCreated: 2026-12-19T19:46:01.869Z
 
 **Source:** Thomas Moufet, Theatre of Insects (Insectorum theatrum), London, 1634.
 
-**Language:** Neo-Latin (London 1634, printed posthumously; Moufet died 1604)
+**Language:** Neo-Latin (London 1634, printed posthumously; Moufet † 1604)
+
+The honey drinks from the bee chapter of the first English book on insects, printed in London in 1634, thirty years after Thomas Moufet's death: hydromel after Galen, Pliny, Paulus of Aegina and Dioscorides, an English ship's drink with malt decoction, a Muscovite mead with hop decoction and yeasted toast, and the honey wines of antiquity, from oenomeli with salt, anise and elecampane to nectar from boiled-down must.
 
 This page has 8 mead recipes, in the order of the book.
 
@@ -401,6 +403,6 @@ Moufet gives this honey wine under the name of Dioscorides and places it at the 
 
 ### Credits
 
-Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the digital copy of the Smithsonian Libraries. The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
+Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the Smithsonian Libraries digitised copy. The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
 
-*Book overview (German): [fyndling.de/rezepte/quellen/moufet](https://fyndling.de/rezepte/quellen/moufet/).*
+*Book overview: [fyndling.de/recipes/sources/moufet](https://fyndling.de/recipes/sources/moufet/).*

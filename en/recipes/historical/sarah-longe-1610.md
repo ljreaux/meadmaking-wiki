@@ -1,9 +1,9 @@
 ---
-title: The Recipe Book of Sarah Longe (England, 17th century, additions up to the 18th century)
-description: One mead recipe from Sarah Longe, 17th century, additions up to the 18th century, with notes for mead makers
+title: "1610 · The Recipe Book of Sarah Longe"
+description: "One mead recipe from Sarah Longe, 17th century, additions up to the 18th century, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

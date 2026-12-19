@@ -1,9 +1,9 @@
 ---
-title: Recipe book, Wellcome MS.144 (England, c. 1650 to 1731)
-description: 6 mead recipes from Wellcome MS.144, c. 1650 to 1731, with notes for mead makers
+title: "1650 · Recipe book, Wellcome MS.144"
+description: "6 mead recipes from Wellcome MS.144, c. 1650 to 1731, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -104,7 +104,7 @@ Keep it in a cool room, and when it hisses or sings it is fit to drink.
 
 - ***keeler*:** Keeler: a shallow wooden vessel in which the boiled must cools before it goes into the cask. The same vessel appears in the hydromel on the same page.
 - ***till aegge will swime on it*:** The egg test: boil until an egg floats on the liquid. Here it replaces any statement of quantity; the text gives no other measure.
-- ***hise or singe*:** Hissing or singing is the sound of fermentation in the cask. The text takes it as a sign that the mead is ready to drink; Digby too writes of a metheglin that is ready when it hisses in the bucket ([dig-019](https://fyndling.de/recipes/dig-019/)).
+- ***hise or singe*:** Hissing or singing is the sound of fermentation in the cask. The text takes it as a sign that the mead is ready to drink; Digby too writes of a metheglin that is ready when it hisses in the bucket ([dig-019](https://fyndling.de/rezepte/dig-019/)).
 
 #### Brewing notes
 
@@ -122,7 +122,7 @@ Keep it in a cool room, and when it hisses or sings it is fit to drink.
 
 #### Commentary
 
-The entry is in the same hand directly below the [hydromel](https://fyndling.de/recipes/ms144-001/) and is much briefer: no quantity, no yeast, no duration, only signs – the egg that floats on the comb water, and the cask that hisses or sings. Mead made from soaked combs is also known from the printed books: Charles Butler (1623) lays the combs in water overnight and presses them out ([but-001](https://fyndling.de/recipes/but-001/)), and Kenelm Digby (1669) likewise lays the combs in water overnight for a [white metheglin](https://fyndling.de/recipes/dig-053/) and adds honey until an egg floats. No copying is evident; the wording is in each case its own. In the same volume another hand describes a second [comb mead](https://fyndling.de/recipes/ms144-005/), there optionally with a bunch of herbs, beer yeast and half a year in the cask.
+The entry is in the same hand directly below the [hydromel](https://fyndling.de/rezepte/ms144-001/) and is much briefer: no quantity, no yeast, no duration, only signs – the egg that floats on the comb water, and the cask that hisses or sings. Mead made from soaked combs is also known from the printed books: Charles Butler (1623) lays the combs in water overnight and presses them out ([but-001](https://fyndling.de/rezepte/but-001/)), and Kenelm Digby (1669) likewise lays the combs in water overnight for a [white metheglin](https://fyndling.de/rezepte/dig-053/) and adds honey until an egg floats. No copying is evident; the wording is in each case its own. In the same volume another hand describes a second [comb mead](https://fyndling.de/rezepte/ms144-005/), there optionally with a bunch of herbs, beer yeast and half a year in the cask.
 
 ### Mead that Drinks like Sherry, with Rosemary and Cinnamon
 
@@ -313,7 +313,7 @@ Assumptions: honey and water are measured by the same measure, the size of the q
 
 #### Commentary
 
-The entry is in the round hand of MS.144 on fol. 96r and runs over onto fol. 96v, between an instruction to boil fish and a ginger bread. It reckons with the cook's own combs: the main recipe takes the honey from soaked pieces of comb, and only a final clause says what will do for someone who has no comb. The entry leaves the herbs optional and measures them by the cask, not by a number of gallons. Although herbs and spices belong to it, the drink is called simply _Mead_ here; Digby describes a process with soaked combs, egg test, ale yeast and a spice bag after fermentation under the name _White Metheglin_ ([dig-053](https://fyndling.de/recipes/dig-053/)), with different wording and different herbs.
+The entry is in the round hand of MS.144 on fol. 96r and runs over onto fol. 96v, between an instruction to boil fish and a ginger bread. It reckons with the cook's own combs: the main recipe takes the honey from soaked pieces of comb, and only a final clause says what will do for someone who has no comb. The entry leaves the herbs optional and measures them by the cask, not by a number of gallons. Although herbs and spices belong to it, the drink is called simply _Mead_ here; Digby describes a process with soaked combs, egg test, ale yeast and a spice bag after fermentation under the name _White Metheglin_ ([dig-053](https://fyndling.de/rezepte/dig-053/)), with different wording and different herbs.
 
 ### Mead with raisins and currants (1731)
 

@@ -1,9 +1,9 @@
 ---
-title: Olaus Magnus, History of the Northern Peoples (Rome (subject: Scandinavia, Poland, Lithuania), 1555)
-description: 4 mead recipes from Olaus Magnus, 1555, in English translation
+title: "1555 · Olaus Magnus, History of the Northern Peoples"
+description: "4 mead recipes from Olaus Magnus, 1555, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, hopped, 16th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

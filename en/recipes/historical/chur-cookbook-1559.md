@@ -1,9 +1,9 @@
 ---
-title: The Chur Cookbook (Churer Kochbuch), Chur (Graubünden), 1559 (core; additions up to the late 17th century)
-description: 2 mead recipes from Chur Cookbook, 1559 (core; additions up to the late 17th century), in English translation
+title: "1559 · The Chur Cookbook (Churer Kochbuch)"
+description: "2 mead recipes from Chur Cookbook, 1559 (core; additions up to the late 17th century), in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 16th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -47,7 +47,7 @@ To make mead. Take 8 Maß of water to one Maß of good honey, let it boil in a k
 
 **Fire and scum.** The fire is to be gentle and not smoke; the text gives no reason for this. It is skimmed continually as long as the liquor boils. The liquor itself shows the end: when it “anfacht ganz klar zů werden” (begins to become quite clear). _Schumen_ in the sense of to skim is already known in Middle High German, also of honey (Lexer, Mittelhochdeutsches Handwörterbuch, _schûmen_).
 
-**Fermentation.** The text does not mention yeast. The boiled liquor is sterile, and the fermentation comes from the cask: a cask used for wine, in whose wood the yeast sits. Fermentation is mentioned only as the reason not to fill the cask too full, for fermenting mead rises. Wirsung and Rasch, who give the same method, leave three fingers empty for this ([Mead in the cask](https://fyndling.de/recipes/ras-077/)), Ryff three finger-breadths ([Mead or honey water](https://fyndling.de/recipes/ryf-039/)). How long the mead ferments and when it is drunk, the Chur version does not say.
+**Fermentation.** The text does not mention yeast. The boiled liquor is sterile, and the fermentation comes from the cask: a cask used for wine, in whose wood the yeast sits. Fermentation is mentioned only as the reason not to fill the cask too full, for fermenting mead rises. Wirsung and Rasch, who give the same method, leave three fingers empty for this ([Mead in the cask](https://fyndling.de/rezepte/ras-077/)), Ryff three finger-breadths ([Mead or honey water](https://fyndling.de/rezepte/ryf-039/)). How long the mead ferments and when it is drunk, the Chur version does not say.
 
 **For mead makers: the figures**
 
@@ -66,7 +66,7 @@ Assumptions: honey and water are measured in the same measure of capacity, so th
 
 #### Commentary
 
-The recipe appears almost sentence for sentence in the mead section that Christoph Wirsung's Arzneibuch (Heidelberg 1568) and Johann Rasch's Weinbuch (around 1580, [Mead in the cask](https://fyndling.de/recipes/ras-077/)) give in identical wording: one Maß of good honey to eight Maß of water, boiled in a kettle over a gentle fire without smoke and skimmed continually until it begins to become quite clear. The Chur version is shorter. It omits the advice to boil mead that is to be kept longer for longer, the three fingers of empty space and the spice; what remains is the warning not to fill the cask too full. Whether the scribe had one of these books or a common source before him is an open question. Ryff already has the same ratio of one to eight in 1562 ([Mead or honey water](https://fyndling.de/recipes/ryf-039/)), in his own words. The Koch- und Kellermeisterei of 1566 and Rumpolt ([Mead with roses and bay berries](https://fyndling.de/recipes/rum-1972/)) know a different mead, with six Maß of water to one Maß of honey, roses and bay; the Chur recipe shares only the fire without smoke with it.
+The recipe appears almost sentence for sentence in the mead section that Christoph Wirsung's Arzneibuch (Heidelberg 1568) and Johann Rasch's Weinbuch (around 1580, [Mead in the cask](https://fyndling.de/rezepte/ras-077/)) give in identical wording: one Maß of good honey to eight Maß of water, boiled in a kettle over a gentle fire without smoke and skimmed continually until it begins to become quite clear. The Chur version is shorter. It omits the advice to boil mead that is to be kept longer for longer, the three fingers of empty space and the spice; what remains is the warning not to fill the cask too full. Whether the scribe had one of these books or a common source before him is an open question. Ryff already has the same ratio of one to eight in 1562 ([Mead or honey water](https://fyndling.de/rezepte/ryf-039/)), in his own words. The Koch- und Kellermeisterei of 1566 and Rumpolt ([Mead with roses and bay berries](https://fyndling.de/rezepte/rum-1972/)) know a different mead, with six Maß of water to one Maß of honey, roses and bay; the Chur recipe shares only the fire without smoke with it.
 
 ### Another mead, to make in haste
 
@@ -85,16 +85,16 @@ Another, to make in haste: Take a good nutmeg and a little cinnamon, pour 3 Maß
 
 #### Notes
 
-- ***gelütertes honig*:** Clarified (geläutert) means made clear, that is, cleaned, by boiling and skimming or by straining (Schweizerisches Idiotikon, vol. 3, col. 1516, _lǖteren_; Frühneuhochdeutsches Wörterbuch, _läutern_). For honey this means bringing it to the boil and removing the scum that rises, as the [mead made of honey and water](https://fyndling.de/recipes/chu-408/) immediately before describes.
+- ***gelütertes honig*:** Clarified (geläutert) means made clear, that is, cleaned, by boiling and skimming or by straining (Schweizerisches Idiotikon, vol. 3, col. 1516, _lǖteren_; Frühneuhochdeutsches Wörterbuch, _läutern_). For honey this means bringing it to the boil and removing the scum that rises, as the [mead made of honey and water](https://fyndling.de/rezepte/chu-408/) immediately before describes.
 - ***maß*:** A measure of capacity for liquids. Letsch 2018, p. 425 estimates the Chur Maß at about 1.33 litres and the pound at 462.6 grams (light pound of 32 Lot) or 520.4 grams (pound of 36 Lot). The recipe does not say whether the scribe means these Chur values; only the proportion is certain: three Maß of water are boiled down to one and a half.
 
 #### Brewing notes
 
-**What is it?** A mead for drinking at once. Water is boiled with a nutmeg and some cinnamon and then boiled down further with clarified honey. “Ein anderer” follows on from the [mead made of honey and water](https://fyndling.de/recipes/chu-408/) before it; “in Jhl” means “in haste” (Schweizerisches Idiotikon, vol. 1, col. 179). Rasch's Weinbuch gives the same recipe explicitly as a mead that is prepared “in der eyl” ([Mead in haste](https://fyndling.de/recipes/ras-080/)).
+**What is it?** A mead for drinking at once. Water is boiled with a nutmeg and some cinnamon and then boiled down further with clarified honey. “Ein anderer” follows on from the [mead made of honey and water](https://fyndling.de/rezepte/chu-408/) before it; “in Jhl” means “in haste” (Schweizerisches Idiotikon, vol. 1, col. 179). Rasch's Weinbuch gives the same recipe explicitly as a mead that is prepared “in der eyl” ([Mead in haste](https://fyndling.de/rezepte/ras-080/)).
 
-**How far is it boiled down?** In two stages. First the water boils with the spices down by a third, so three Maß become two; this is how the liquid draws out the spices. Then the honey is added, and it boils further until one and a half Maß remain, half of the water. The end is therefore recognised by volume, not by a time. Both parallels read it this way: Rasch has it “ein dꝛittheil einſieden” and ends at “anderthalb maß”, and the Wolfenbüttel manuscript of 1543 boils four Maß down to one before the honey is added ([Mead with nutmeg and cinnamon](https://fyndling.de/recipes/wo10-021/)). “and halb” is a short form of “anderthalb” (Schweizerisches Idiotikon, vol. 2, col. 1163).
+**How far is it boiled down?** In two stages. First the water boils with the spices down by a third, so three Maß become two; this is how the liquid draws out the spices. Then the honey is added, and it boils further until one and a half Maß remain, half of the water. The end is therefore recognised by volume, not by a time. Both parallels read it this way: Rasch has it “ein dꝛittheil einſieden” and ends at “anderthalb maß”, and the Wolfenbüttel manuscript of 1543 boils four Maß down to one before the honey is added ([Mead with nutmeg and cinnamon](https://fyndling.de/rezepte/wo10-021/)). “and halb” is a short form of “anderthalb” (Schweizerisches Idiotikon, vol. 2, col. 1163).
 
-**Does it ferment?** No, it is drunk fresh. The text names neither yeast nor cask nor a waiting time, and the liquid is made for this: boiled down to half, it stays thin (see the figures below), about half as sweet as a must that is left to ferment. This is how mead was boiled when it was to be drunk at once. Ryff 1562 says that whoever wants to drink it up fresh should not boil it down “nit zůdick einſieden”; he stores and ferments only the liquid that boils “biß er kläberig würt” ([Mead or honey water](https://fyndling.de/recipes/ryf-039/)). Rasch explicitly has his mead for immediate use wait for no “auff kein vergieren” ([Mead for immediate drinking](https://fyndling.de/recipes/ras-078/)).
+**Does it ferment?** No, it is drunk fresh. The text names neither yeast nor cask nor a waiting time, and the liquid is made for this: boiled down to half, it stays thin (see the figures below), about half as sweet as a must that is left to ferment. This is how mead was boiled when it was to be drunk at once. Ryff 1562 says that whoever wants to drink it up fresh should not boil it down “nit zůdick einſieden”; he stores and ferments only the liquid that boils “biß er kläberig würt” ([Mead or honey water](https://fyndling.de/rezepte/ryf-039/)). Rasch explicitly has his mead for immediate use wait for no “auff kein vergieren” ([Mead for immediate drinking](https://fyndling.de/rezepte/ras-078/)).
 
 **For mead makers: the figures** A model calculation, not a measurement. Letsch's estimates for the Chur Maß and pound are assumed (Letsch 2018, p. 425; see the note on _maß_); whether the scribe means them, the text does not say. Reading A takes the light pound of 32 Lot, reading B the pound of 36 Lot; the range in each row comes from the water content of the honey. The liquid is calculated after boiling down to half of the original batch.
 
@@ -109,7 +109,7 @@ Another, to make in haste: Take a good nutmeg and a little cinnamon, pour 3 Maß
 
 #### Commentary
 
-The manuscript places this recipe as a quick version after the ordinary [mead made of honey and water](https://fyndling.de/recipes/chu-408/), which ferments in the cask. It appears almost word for word in Rasch's Weinbuch (around 1580): the same good nutmeg, three Maß of water, boiled down by a third, half a pound of clarified honey, and one and a half Maß at the end ([Mead in haste](https://fyndling.de/recipes/ras-080/)). Rasch takes two Lot of finely cut cinnamon instead of “a little”, speaks of large Maß and of “about” one and a half Maß, and adds a list of the effects of mead, which is missing here. A similar method, with the honey measured by volume, is already found in a Wolfenbüttel manuscript of 1543 ([Mead with nutmeg and cinnamon](https://fyndling.de/recipes/wo10-021/)). The Koch- und Kellermeisterei has only one mead, which ferments in the cask, and no quick version.
+The manuscript places this recipe as a quick version after the ordinary [mead made of honey and water](https://fyndling.de/rezepte/chu-408/), which ferments in the cask. It appears almost word for word in Rasch's Weinbuch (around 1580): the same good nutmeg, three Maß of water, boiled down by a third, half a pound of clarified honey, and one and a half Maß at the end ([Mead in haste](https://fyndling.de/rezepte/ras-080/)). Rasch takes two Lot of finely cut cinnamon instead of “a little”, speaks of large Maß and of “about” one and a half Maß, and adds a list of the effects of mead, which is missing here. A similar method, with the honey measured by volume, is already found in a Wolfenbüttel manuscript of 1543 ([Mead with nutmeg and cinnamon](https://fyndling.de/rezepte/wo10-021/)). The Koch- und Kellermeisterei has only one mead, which ferments in the cask, and no quick version.
 
 ### Credits
 

@@ -1,9 +1,9 @@
 ---
-title: Frances Springatt's recipe book, Wellcome MS.4683 (England, from 1686)
-description: 3 mead recipes from Springatt MS.4683, from 1686, with notes for mead makers
+title: "1690 · Frances Springatt's recipe book, Wellcome MS.4683"
+description: "3 mead recipes from Springatt MS.4683, from 1686, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -17,6 +17,8 @@ dateCreated: 2026-12-19T19:46:01.869Z
 **Source:** Frances Springatt's recipe book, Wellcome MS.4683, England, from 1686.
 
 **Language:** Early Modern English (England, Frances Springatt, from 1686, two hands); phonetic spelling (on pound, gallen, Eest)
+
+Three mead recipes from the household and medical recipe book of Frances Springatt, Wellcome Collection MS.4683, in two hands: a white mead with three spices and three herbs that Kenelm Digby also printed, a mead with ginger, mace and yeasted toast, and a metheglin with wild thyme and a spice bag hung from the bunghole for one or two years.
 
 The book is in English already. The text below keeps the original wording wherever a modern reader understands it: spelling and punctuation are modernized, and only words nobody knows today are replaced. Amounts are given metric first, with the old measure in brackets.
 
@@ -202,6 +204,6 @@ The recipe is on fol. 65r in a different, darker hand from the two other mead re
 
 ### Credits
 
-Edited text, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the digital copy of the Wellcome Collection.
+Edited text, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the Wellcome Collection digitised copy.
 
-*Book overview (German): [fyndling.de/rezepte/quellen/wellcome_ms4683](https://fyndling.de/rezepte/quellen/wellcome_ms4683/).*
+*Book overview: [fyndling.de/recipes/sources/wellcome_ms4683](https://fyndling.de/recipes/sources/wellcome_ms4683/).*

@@ -1,9 +1,9 @@
 ---
-title: Hartlib, The Reformed Common-Wealth of Bees (London, 1655)
-description: 3 mead recipes from Hartlib, 1655, with notes for mead makers
+title: "1655 · Hartlib, The Reformed Common-Wealth of Bees"
+description: "3 mead recipes from Hartlib, 1655, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, pyment, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -53,7 +53,7 @@ I desire to hear what other ingenious things are written of late. I think these 
 - ***pottles*:** A pottle is half a gallon, about 2 l. Ludwig (1706): “ein halber gallon, oder zwey Engliſche maaſſe” (half a gallon, or two English measures). What is meant is jugs or bottles of this size.
 - ***barm or yeſt*:** Barm is the yeast foam that forms on fermenting beer. Phillips (1658): “Barm, yest, the flowring, or over-decking of Beer”. The writer himself compares it with beer and ale.
 - ***Greek Wine*:** Imported wine from the eastern Mediterranean. Blount (1656) calls the wine of Chios “one of the best sorts of Greek wine”. The letter does not name a particular kind.
-- ***Glauber*:** Very probably Johann Rudolph Glauber. From his chemical compendium, the “Appendicis Generalis Zweite Centuria” (Amsterdam 1660), six recipes appear here, including a [mead made from honey boiled down until brown](https://fyndling.de/recipes/gla-005/). This part appeared only after the letter; the text does not say which work is meant by “his Appendix”.
+- ***Glauber*:** Very probably Johann Rudolph Glauber. From his chemical compendium, the “Appendicis Generalis Zweite Centuria” (Amsterdam 1660), six recipes appear here, including a [mead made from honey boiled down until brown](https://fyndling.de/rezepte/gla-005/). This part appeared only after the letter; the text does not say which work is meant by “his Appendix”.
 
 #### Brewing notes
 

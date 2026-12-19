@@ -1,9 +1,9 @@
 ---
-title: English composite volume with the Tractatus de Magnete (England, 14th century)
-description: 2 mead recipes from Tractatus Miscellany, 14th century, with notes for mead makers
+title: "1350 · English composite volume with the Tractatus de Magnete"
+description: "2 mead recipes from Tractatus Miscellany, 14th century, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 14th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---

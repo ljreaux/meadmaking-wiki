@@ -1,9 +1,9 @@
 ---
-title: Joseph Du Chesne (Quercetanus), Pharmacopoea dogmaticorum restituta (Frankfurt am Main (author in Paris), 1607)
-description: 2 mead recipes from Du Chesne, 1607, in English translation
+title: "1607 · Joseph Du Chesne (Quercetanus), Pharmacopoea dogmaticorum restituta"
+description: "2 mead recipes from Du Chesne, 1607, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -16,7 +16,9 @@ dateCreated: 2026-12-19T19:46:01.869Z
 
 **Source:** Joseph Du Chesne (Quercetanus), Pharmacopoea dogmaticorum restituta, Frankfurt am Main (author in Paris), 1607.
 
-**Language:** Neo-Latin (apothecaries' Latin, Frankfurt reprint 1607 of the Paris work)
+**Language:** Neo-Latin (apothecaries' Latin, Frankfurt reprint of 1607 of the Paris work)
+
+The chapter on honey drinks from the pharmacopoeia of the French royal physician Joseph Du Chesne (Quercetanus), Frankfurt print of 1607: a mead from Narbonne honey fermented in malmsey casks, the simple apothecaries' hydromel, a cherry hydromel against thirst in fevers, and a spiced mead with herbs, bay berries, hops and a bag of spices communicated by the late Elector Frederick of the Palatinate.
 
 This page has 2 mead recipes, in the order of the book.
 
@@ -172,6 +174,6 @@ The same basic method appears in German in Hohberg 1682, after the “Author des
 
 ### Credits
 
-Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the digital copy (archive.org, bub_gb_MN_XMSVxBQ8C). The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
+Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the digitised copy (archive.org, bub_gb_MN_XMSVxBQ8C). The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
 
-*Book overview (German): [fyndling.de/rezepte/quellen/du_chesne](https://fyndling.de/rezepte/quellen/du_chesne/).*
+*Book overview: [fyndling.de/recipes/sources/du_chesne](https://fyndling.de/recipes/sources/du_chesne/).*

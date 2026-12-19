@@ -1,9 +1,9 @@
 ---
-title: Kenelm Digby, The Closet Opened (London, 1669), part 3 of 5
-description: 21 mead recipes from Digby, 1669, with notes for mead makers
+title: "1669 · Kenelm Digby, The Closet Opened (3/5)"
+description: "21 mead recipes from Digby, 1669, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -700,7 +700,7 @@ And when it hath done working, put into your barrel a bag of spice of nutmegs, g
 
 **What is it?** A metheglin, that is, a mead flavoured with herbs and spices. Its base is not fresh water but the soaking water of combs from which the honey has already run out. The text does not explain what the “white” of the heading means. It also gives no quantities for combs, water or honey.
 
-**The comb water.** Digby does not say here that residual honey passes from the combs into the water overnight, but that is the obvious purpose. In his [honey drink](https://fyndling.de/recipes/dig-085/) he describes it as the custom of other people to lay the combs in water when taking the bees.
+**The comb water.** Digby does not say here that residual honey passes from the combs into the water overnight, but that is the obvious purpose. In his [honey drink](https://fyndling.de/rezepte/dig-085/) he describes it as the custom of other people to lay the combs in water when taking the bees.
 
 **Clarifying and skimming.** The liquid is put on to boil and clarified with the egg white: it coagulates in the heat and takes the cloudiness with it, which then goes off with the scum. The text does not say whether the egg white is beaten beforehand.
 
@@ -841,7 +841,7 @@ The book gives no consistent line on sun fermentation. In Mr. Masillon's recipe 
 - ***Eringo-roots*:** Roots of the eryngo (Ludwig 1706: “eringo, mannstreu”).
 - ***Roman-worm-wood*:** Roman wormwood, a species of wormwood. Digby does not name the exact species.
 - ***Philipendula*:** Ludwig 1706 translates “filipendula, rother steinbrech”; what is probably meant is dropwort (Filipendula vulgaris). Digby names no more precise species.
-- ***bear an Egg*:** The egg test: the liquid is rich enough in honey when an egg floats in it. Digby gives no coin measure here; the [sister recipe](https://fyndling.de/recipes/dig-072/) says “the breadth of a three pence”.
+- ***bear an Egg*:** The egg test: the liquid is rich enough in honey when an egg floats in it. Digby gives no coin measure here; the [sister recipe](https://fyndling.de/rezepte/dig-072/) says “the breadth of a three pence”.
 - ***work and labour*:** Here not fermenting but manual work until the honey is dissolved. Only “let it work” further down means fermenting.
 - ***barm*:** Beer yeast, that is top yeast from ale brewing. Not baker's yeast.
 
@@ -849,19 +849,19 @@ The book gives no consistent line on sun fermentation. In Mr. Masillon's recipe 
 
 **What is it?** A herbal metheglin with 23 plants, of which Digby expressly requires only as many as you please to put in. The herbs do not ferment with it: they are boiled out beforehand, and only the strained last water receives the honey.
 
-**The boiling.** The end point depends on the colour; the text gives no boiling times. Whether the earlier waters are thrown away, this version does not say; the [short version](https://fyndling.de/recipes/dig-029/) states it expressly: “The first waters are thrown away.” All that is certain is that the last water must be about 50 l (twelve gallons) and stands another day and night on the herbs.
+**The boiling.** The end point depends on the colour; the text gives no boiling times. Whether the earlier waters are thrown away, this version does not say; the [short version](https://fyndling.de/rezepte/dig-029/) states it expressly: “The first waters are thrown away.” All that is certain is that the last water must be about 50 l (twelve gallons) and stands another day and night on the herbs.
 
 **The honey.** The quantity is determined by the egg test alone, here without a coin measure. The working is manual labour, not yet fermentation; Digby names no implement.
 
 **The clearing.** Egg whites and shells boil along for a quarter of an hour, then it is skimmed. Digby gives no reason for the step.
 
-**The fermentation.** Egg white, barm and wheat flour go into the barrel beaten together, and only after that does it say “let it work”. How long the barrel stays open and how to recognise the end, the text does not say. The [longer sister recipe](https://fyndling.de/recipes/dig-072/) gives as the purpose of the same mixture that the mead can be drunk soon: “that you may drink of it presently”. Here, by contrast, six weeks in the barrel follow. The seal of clay and salt is explained there: “to keep it moist”.
+**The fermentation.** Egg white, barm and wheat flour go into the barrel beaten together, and only after that does it say “let it work”. How long the barrel stays open and how to recognise the end, the text does not say. The [longer sister recipe](https://fyndling.de/rezepte/dig-072/) gives as the purpose of the same mixture that the mead can be drunk soon: “that you may drink of it presently”. Here, by contrast, six weeks in the barrel follow. The seal of clay and salt is explained there: “to keep it moist”.
 
 **Practice.** Over the fire the text specifies only the quarter hour of clearing. The raw egg white goes into the boiled liquor, so use only fresh eggs and clean vessels. Modern note, not in Digby: pennyroyal contains pulegone, sassafras safrole; both are regarded as unsafe and can be left out thanks to Digby's free choice. If the mead goes on fermenting in the bottle, pressure builds up in tightly closed bottles, and ordinary bottles can burst. So use pressure-resistant bottles (swing-top or sparkling wine bottles), store them cool and open them carefully.
 
 #### Commentary
 
-The same instructions appear several times in the volume: almost word for word as a [“Receipt”](https://fyndling.de/recipes/dig-083/) without a name, there with about 70 l (eighteen gallons) instead of about 50 l (twelve gallons) in the last water, and also in a [version with proportions](https://fyndling.de/recipes/dig-072/) and a [short one with five herbs](https://fyndling.de/recipes/dig-029/). Only here does it carry a name. The recipe does not say which Countess of Dorset is meant.
+The same instructions appear several times in the volume: almost word for word as a [“Receipt”](https://fyndling.de/rezepte/dig-083/) without a name, there with about 70 l (eighteen gallons) instead of about 50 l (twelve gallons) in the last water, and also in a [version with proportions](https://fyndling.de/rezepte/dig-072/) and a [short one with five herbs](https://fyndling.de/rezepte/dig-029/). Only here does it carry a name. The recipe does not say which Countess of Dorset is meant.
 
 ### White Metheglin, another way, with Muscovy and thirty egg whites
 

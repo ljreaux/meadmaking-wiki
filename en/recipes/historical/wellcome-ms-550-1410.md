@@ -1,9 +1,9 @@
 ---
-title: Medical miscellany, Wellcome MS.550 (England, early 15th century)
-description: 3 mead recipes from Wellcome MS.550, early 15th century, in English translation
+title: "1410 · Medical miscellany, Wellcome MS.550"
+description: "3 mead recipes from Wellcome MS.550, early 15th century, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, braggot, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -53,13 +53,13 @@ In winter the vessel must [?] likewise [?] be covered and stand 6 days, in summe
 #### Notes
 
 - ***lagena*:** Gallon, reckoned here roughly as about 4 l. The gallon of this period was not uniform; the proportions of the quantities are unaffected.
-- ***nove c[er]visie*:** Fresh, young ale that is still working. The next entry says so itself: “purgabit se, i[d est] nova c[er]visia” (it will purge itself, that is, fresh ale) ([ms550-008](https://fyndling.de/recipes/ms550-008/)).
+- ***nove c[er]visie*:** Fresh, young ale that is still working. The next entry says so itself: “purgabit se, i[d est] nova c[er]visia” (it will purge itself, that is, fresh ale) ([ms550-008](https://fyndling.de/rezepte/ms550-008/)).
 
 #### Brewing notes
 
-**What is it?** A boiled, spiced honey water that is mixed with twice the amount of fresh ale and then stands covered for some days. The mixture consists of about two thirds ale. In substance this is the rule by which the same manuscript makes [braggot](https://fyndling.de/recipes/ms550-003/): twice the amount of fresh ale or more on the cooled honey water. This entry does not give the name.
+**What is it?** A boiled, spiced honey water that is mixed with twice the amount of fresh ale and then stands covered for some days. The mixture consists of about two thirds ale. In substance this is the rule by which the same manuscript makes [braggot](https://fyndling.de/rezepte/ms550-003/): twice the amount of fresh ale or more on the cooled honey water. This entry does not give the name.
 
-**The yeast.** The text names no yeast, and the boiled honey water brings none with it. The fermentation comes with the fresh ale: young ale is still working and carries its yeast in itself. For the [mellicium](https://fyndling.de/recipes/ms550-002/) the same manuscript prepares the yeast from fresh ale specially, and the next entry explains “nova cervisia” as ale that is still purging itself ([ms550-008](https://fyndling.de/recipes/ms550-008/)). The honey water must therefore be cooled before the ale is added; the text states this order explicitly. The 6 or 8 days of standing are accordingly the fermentation time: what is drunk is a young drink, not a matured mead.
+**The yeast.** The text names no yeast, and the boiled honey water brings none with it. The fermentation comes with the fresh ale: young ale is still working and carries its yeast in itself. For the [mellicium](https://fyndling.de/rezepte/ms550-002/) the same manuscript prepares the yeast from fresh ale specially, and the next entry explains “nova cervisia” as ale that is still purging itself ([ms550-008](https://fyndling.de/rezepte/ms550-008/)). The honey water must therefore be cooled before the ale is added; the text states this order explicitly. The 6 or 8 days of standing are accordingly the fermentation time: what is drunk is a young drink, not a matured mead.
 
 **Spices and herbs.** Ginger, galangal and cinnamon go into the brew powdered and boil with it (“quo bene decocto”). The herbs have no quantity of their own; they are in the same sentence as the spices, so that “the same amount” of each may also be meant. Which plant “pulegium montanum” is remains open: the herbals of the 16th century give the name to wild basil, others to wild thyme. Pennyroyal in the narrower sense (Mentha pulegium), which is questionable in larger quantities, is probably not meant, given the epithet “montanum”.
 
@@ -81,7 +81,7 @@ Assumptions: honey and water measured in the same volume measure, so the gallon 
 
 #### Commentary
 
-The entry begins in the manuscript in the middle of the last line of fol. 104v, immediately after the [spiced water after the heathens](https://fyndling.de/recipes/ms550-007/), and links to it with “Item”; the line in which it ends is where the [ale with red wine for the rich](https://fyndling.de/recipes/ms550-008/) begins. It is headed “pro magnatibus”, for the great, and names an authority: Henry de Kendale, “justiciarius domini regis Anglie”, a judge of the King of England. The text says no more about him. The quantities, about 150 l (37 gallons) in all, are meant for a large household. Among the honey drinks of the section, only this entry includes long-distance-trade spices already in the basic recipe; in the [drink in the Irish manner](https://fyndling.de/recipes/ms550-004/) spices are added only “pro divitibus”. A much later English instruction in [Digby](https://fyndling.de/recipes/dig-082/) likewise gives spiced ale with the herb mead, but only a little, and with its own barm.
+The entry begins in the manuscript in the middle of the last line of fol. 104v, immediately after the [spiced water after the heathens](https://fyndling.de/rezepte/ms550-007/), and links to it with “Item”; the line in which it ends is where the [ale with red wine for the rich](https://fyndling.de/rezepte/ms550-008/) begins. It is headed “pro magnatibus”, for the great, and names an authority: Henry de Kendale, “justiciarius domini regis Anglie”, a judge of the King of England. The text says no more about him. The quantities, about 150 l (37 gallons) in all, are meant for a large household. Among the honey drinks of the section, only this entry includes long-distance-trade spices already in the basic recipe; in the [drink in the Irish manner](https://fyndling.de/rezepte/ms550-004/) spices are added only “pro divitibus”. A much later English instruction in [Digby](https://fyndling.de/rezepte/dig-082/) likewise gives spiced ale with the herb mead, but only a little, and with its own barm.
 
 ### Mellicium with egg test
 
@@ -121,7 +121,7 @@ The vessel is to be covered with a linen cloth so that the opening is closed [?]
 
 **Using the yeast twice.** The drawn-off yeast is not thrown away: fresh ale on it gives a drink for the household servants. The ratio of two gallons of lees to twelve gallons of mellicium is generous; with the lees, ale also goes into the mead.
 
-**The egg test.** An egg is put into the drink; if as much of it shows as the curve of a penny makes, it is strong enough. When the test is made is not stated. The obvious reading is a test on the cooled honey water before the yeast is added, because the text lets the strength be chosen through the amount of water and because [b4-267](https://fyndling.de/recipes/b4-267/) also puts the egg into the unfermented honey water. Today one would say: the more honey is dissolved, the heavier the liquid and the higher the egg floats.
+**The egg test.** An egg is put into the drink; if as much of it shows as the curve of a penny makes, it is strong enough. When the test is made is not stated. The obvious reading is a test on the cooled honey water before the yeast is added, because the text lets the strength be chosen through the amount of water and because [b4-267](https://fyndling.de/rezepte/b4-267/) also puts the egg into the unfermented honey water. Today one would say: the more honey is dissolved, the heavier the liquid and the higher the egg floats.
 
 **For mead makers: the numbers**
 
@@ -138,7 +138,7 @@ Assumptions of the model: sugar content of the honey and loss through boiling do
 
 #### Commentary
 
-The entry is the base text for the braggot that follows directly in the section and begins with “Ex hoc mellicio” ([ms550-003](https://fyndling.de/recipes/ms550-003/)). It leaves the strength to the maker: five or six parts of water, depending on how strong one wants the mead, and at the end the sentence that a weaker drink is just as some like it. The text names a target group only for the second pouring: fresh ale onto the drawn-off yeast gives a drink for the ordinary household servants, whereas other entries in the same section write for “the great” ([ms550-001](https://fyndling.de/recipes/ms550-001/)) or for the rich. The egg test with a coin as measure recurs in English mead recipes of the 17th century, for example in Worlidge, where the egg is to float “about the breadth of a Groat” above the liquid ([wor-019](https://fyndling.de/recipes/wor-019/)). A test with a fresh egg together with beer yeast is also known from the south German [b4-267](https://fyndling.de/recipes/b4-267/).
+The entry is the base text for the braggot that follows directly in the section and begins with “Ex hoc mellicio” ([ms550-003](https://fyndling.de/rezepte/ms550-003/)). It leaves the strength to the maker: five or six parts of water, depending on how strong one wants the mead, and at the end the sentence that a weaker drink is just as some like it. The text names a target group only for the second pouring: fresh ale onto the drawn-off yeast gives a drink for the ordinary household servants, whereas other entries in the same section write for “the great” ([ms550-001](https://fyndling.de/rezepte/ms550-001/)) or for the rich. The egg test with a coin as measure recurs in English mead recipes of the 17th century, for example in Worlidge, where the egg is to float “about the breadth of a Groat” above the liquid ([wor-019](https://fyndling.de/rezepte/wor-019/)). A test with a fresh egg together with beer yeast is also known from the south German [b4-267](https://fyndling.de/rezepte/b4-267/).
 
 ### Braggot: Honey Drink with Fresh Ale
 
@@ -164,7 +164,7 @@ And note: the more Mellicium is added to the ale, the stronger it becomes. Alway
 
 #### Brewing notes
 
-**What is Mellicium?** This is what the manuscript calls its mead; how it is made is in the entry directly before ([ms550-002](https://fyndling.de/recipes/ms550-002/)): about 4 l (one gallon) of raw honey to about 20 or 24 l (five or six gallons) of lukewarm water, gently boiled, cooled and fermented on the lees of fresh ale. In the Braggot, “this Mellicium” means the first half of that: the boiled and cooled honey water, before it ferments. The word itself belongs to _mel_, honey. The dictionaries of medieval Latin (DMLBS, Du Cange) do not list it; the ancient _mellicratum_, honey water, is related. It is therefore the name this scribe gives to the drink.
+**What is Mellicium?** This is what the manuscript calls its mead; how it is made is in the entry directly before ([ms550-002](https://fyndling.de/rezepte/ms550-002/)): about 4 l (one gallon) of raw honey to about 20 or 24 l (five or six gallons) of lukewarm water, gently boiled, cooled and fermented on the lees of fresh ale. In the Braggot, “this Mellicium” means the first half of that: the boiled and cooled honey water, before it ferments. The word itself belongs to _mel_, honey. The dictionaries of medieval Latin (DMLBS, Du Cange) do not list it; the ancient _mellicratum_, honey water, is related. It is therefore the name this scribe gives to the drink.
 
 **What is it?** Braggot here is a mead with ale: the honey water of the Mellicium is not started with yeast alone, but is mixed with at least twice the amount of fresh ale and ferments together with it. The entry builds on the preceding Mellicium and states only what changes.
 

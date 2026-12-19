@@ -1,9 +1,9 @@
 ---
-title: Medical book, Wellcome MS.MSL.136 (England, mid-15th century)
-description: 3 mead recipes from Wellcome MS.MSL.136, mid-15th century, with notes for mead makers
+title: "1450 · Medical book, Wellcome MS.MSL.136"
+description: "3 mead recipes from Wellcome MS.MSL.136, mid-15th century, with notes for mead makers"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, traditional, metheglin, melomel, 15th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -102,7 +102,7 @@ And in the beginning, when you put honey into the water, it is mighty enough if 
 
 #### Notes
 
-- ***mede eglyn*:** This is what the manuscript calls the drink. In the corpus such herbal meads are called metheglin, for example in Digby ([Herbal metheglin, called Liquor of Life](https://fyndling.de/recipes/dig-039/)). The text does not say where the word comes from.
+- ***mede eglyn*:** This is what the manuscript calls the drink. In the corpus such herbal meads are called metheglin, for example in Digby ([Herbal metheglin, called Liquor of Life](https://fyndling.de/rezepte/dig-039/)). The text does not say where the word comes from.
 - ***lede*:** Cauldron. Stratmann lists _lead_ (also _lede_) as lead and as a leaden vessel; Halliwell lists it in dialect as a tub and also for the copper kitchen cauldron. The text does not say what this cauldron was made of.
 - ***kevers*:** Keeves (vats): Halliwell lists _keeve_ as a large tub used in brewing and _keever_ as a tub.
 - ***fletynge*:** Fleeting (skimming): Halliwell lists _fleet_ for skimming milk and any other liquid. Here it comes after the barm is added, when needed, for four or five days.
@@ -134,7 +134,7 @@ Assumptions of the model: the sugar content of the honey and the loss by reducti
 
 #### Commentary
 
-The entry is under the cough in a medical collection arranged by diseases and drugs, and gives the drink two names, _mede eglyn_ and “wyne of tyrie of tribian [?]”. _Tyre_ appears in a Middle English wine list, which Halliwell quotes under _Malvesye_, beside _capryck_, _malvesyne_ and _alycaunt_; whether the second name follows from that remains open. Brewers' practice and medicine run together here: the barm is expressly added in the brewers' way, and the list of plants is that of a herbal apothecary. Digby 1669 knows the same basic method, a decoction of herbs and roots with liquorice, honey, egg test and ale barm, as [Liquor of Life](https://fyndling.de/recipes/dig-039/), in different wording and without dependence. The medical claim is the manuscript's, not health advice.
+The entry is under the cough in a medical collection arranged by diseases and drugs, and gives the drink two names, _mede eglyn_ and “wyne of tyrie of tribian [?]”. _Tyre_ appears in a Middle English wine list, which Halliwell quotes under _Malvesye_, beside _capryck_, _malvesyne_ and _alycaunt_; whether the second name follows from that remains open. Brewers' practice and medicine run together here: the barm is expressly added in the brewers' way, and the list of plants is that of a herbal apothecary. Digby 1669 knows the same basic method, a decoction of herbs and roots with liquorice, honey, egg test and ale barm, as [Liquor of Life](https://fyndling.de/rezepte/dig-039/), in different wording and without dependence. The medical claim is the manuscript's, not health advice.
 
 ### Fruit mead with damsons or cherries, rosemary and sage
 
@@ -197,7 +197,7 @@ Assumptions: honey and water are measured in the same measure, so the size of th
 
 #### Commentary
 
-The entry is on f. 22v directly after the Claret and follows on with “An othir gode drynke”; it names no medicinal purpose, unlike the metheglin for the cough, which ends on the same page. Each of the three fermented honey drinks of the manuscript names a different fermentation starter: barm, “as brewers done apon ale”, for the metheglin, fresh red lees here, sourdough for the hydromel on f. 89v. Cider in Wellcome MS.550 also ferments on wine lees in our collection ([ms550-013](https://fyndling.de/recipes/ms550-013/), “super feces vini albi”), and in 1669 Digby adds “Mother of Wine” to his weaker mead ([dig-006](https://fyndling.de/recipes/dig-006/)).
+The entry is on f. 22v directly after the Claret and follows on with “An othir gode drynke”; it names no medicinal purpose, unlike the metheglin for the cough, which ends on the same page. Each of the three fermented honey drinks of the manuscript names a different fermentation starter: barm, “as brewers done apon ale”, for the metheglin, fresh red lees here, sourdough for the hydromel on f. 89v. Cider in Wellcome MS.550 also ferments on wine lees in our collection ([ms550-013](https://fyndling.de/rezepte/ms550-013/), “super feces vini albi”), and in 1669 Digby adds “Mother of Wine” to his weaker mead ([dig-006](https://fyndling.de/rezepte/dig-006/)).
 
 ### Hydromel, honey water with sourdough
 
@@ -248,7 +248,7 @@ Assumptions of the model: sugar content and density of the honey and the loss by
 
 #### Commentary
 
-The Latin Alphita glossary (Mowat edition 1887, under _Apomel_) describes _ydromel_ as honey with cold water “sine omni decoccione” (without any boiling), that is, without boiling and without a fixed proportion of honey to water. This entry, by contrast, boils and gives a ratio: a pint of honey to a gallon of water. Kenelm Digby in 1669 still knows bbread leaven as a fermentation starter for mead, as the practice of others which he does not use himself ([dig-001](https://fyndling.de/recipes/dig-001/), [dig-011](https://fyndling.de/recipes/dig-011/)). Digby describes a similarly thin hydromel, boiled and started with ale yeast, for the Queen Mother ([dig-025](https://fyndling.de/recipes/dig-025/)). In the manuscript the entry is found far towards the back on f. 89v, between remedies for liver and spleen and a clarified whey.
+The Latin Alphita glossary (Mowat edition 1887, under _Apomel_) describes _ydromel_ as honey with cold water “sine omni decoccione” (without any boiling), that is, without boiling and without a fixed proportion of honey to water. This entry, by contrast, boils and gives a ratio: a pint of honey to a gallon of water. Kenelm Digby in 1669 still knows bbread leaven as a fermentation starter for mead, as the practice of others which he does not use himself ([dig-001](https://fyndling.de/rezepte/dig-001/), [dig-011](https://fyndling.de/rezepte/dig-011/)). Digby describes a similarly thin hydromel, boiled and started with ale yeast, for the Queen Mother ([dig-025](https://fyndling.de/rezepte/dig-025/)). In the manuscript the entry is found far towards the back on f. 89v, between remedies for liver and spleen and a clarified whey.
 
 ### Credits
 

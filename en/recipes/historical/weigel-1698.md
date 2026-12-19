@@ -1,9 +1,9 @@
 ---
-title: Christoph Weigel, Die Haupt-Stände (Nuremberg (printed in Regensburg), 1698)
-description: One mead recipe from Weigel, 1698, in English translation
+title: "1698 · Christoph Weigel, Die Haupt-Stände"
+description: "One mead recipe from Weigel, 1698, in English translation"
 published: true
-date: 2026-12-19T19:46:01.869Z
-tags: historical
+date: 2026-12-19T22:05:54.808Z
+tags: historical, metheglin, 17th-century
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
@@ -99,7 +99,7 @@ Assumptions: Nuremberg pound about 510 g, so 40 pounds of honey about 20.4 kg an
 
 #### Commentary
 
-Christoph Weigel (1654-1725), copper engraver and publisher in Nuremberg, describes the crafts of his city in his “Abbildung der Gemein-Nützlichen Haupt-Stände” (Regensburg 1698). In the chapter on the gingerbread baker (Lebküchner) he tells how the gingerbread bakers separate the clear virgin honey from raw honeycomb and brew various strong and sweet kinds of mead from what has been separated (p. 516). On p. 520-521 first follows a common mead, which Weigel takes almost word for word from Hohberg's “Georgica curiosa” (1682) ([hoh-001](https://fyndling.de/recipes/hoh-001/)), then this “andere, bessere und viel stärkere” (another, better and much stronger).
+Christoph Weigel (1654-1725), copper engraver and publisher in Nuremberg, describes the crafts of his city in his “Abbildung der Gemein-Nützlichen Haupt-Stände” (Regensburg 1698). In the chapter on the gingerbread baker (Lebküchner) he tells how the gingerbread bakers separate the clear virgin honey from raw honeycomb and brew various strong and sweet kinds of mead from what has been separated (p. 516). On p. 520-521 first follows a common mead, which Weigel takes almost word for word from Hohberg's “Georgica curiosa” (1682) ([hoh-001](https://fyndling.de/rezepte/hoh-001/)), then this “andere, bessere und viel stärkere” (another, better and much stronger).
 
 The section is description in the third person (“verfahren viele also” (many proceed thus), “Etliche nehmen auch” (some also take)), not an instruction to the reader. Therefore sourdough, sour beer and must, elderflower and elderberry juice stand side by side as options.
 
