@@ -1,5 +1,5 @@
 Modern Meadmaking Wiki
-=====================
+======================
 
 This repository contains the page content for the
 `Modern Meadmaking Wiki <https://wiki.meadtools.com/en/home>`_, a community
