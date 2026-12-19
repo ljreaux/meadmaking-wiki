@@ -2,7 +2,7 @@
 title: Bernard G. Penot, Tractatus varii (Frankfurt am Main (author from Port-Sainte-Marie, Aquitaine), 1594)
 description: 2 mead recipes from Penot, 1594, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -16,7 +16,9 @@ dateCreated: 2026-12-19T19:46:01.869Z
 
 **Source:** Bernard G. Penot, Tractatus varii, Frankfurt am Main (author from Port-Sainte-Marie, Aquitaine), 1594.
 
-**Language:** Neo-Latin (humanist and iatrochemical Latin, Frankfurt 1594)
+**Language:** Neo-Latin (humanist and chemiatric Latin, Frankfurt 1594)
+
+The short section “De Hydromelite” from the Paracelsian Bernard G. Penot's treatises on chemical medicines, Frankfurt 1594: a basic mead of one part honey to eight of water, boiled until an egg floats and fermented in a malmsey cask with a bag of mustard seed in the dog-day sun, a mead that tastes of wine thanks to hop-flower juice, and a hydromel vinegar from a spiced sourdough.
 
 This page has 2 mead recipes, in the order of the book.
 
@@ -123,6 +125,6 @@ The section presupposes Penot's basic batch: “Quando ſemel paraſti” means 
 
 ### Credits
 
-Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the digital copy of the Bayerische Staatsbibliothek, Munich. The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
+Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the Bayerische Staatsbibliothek München digitised copy. The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
 
-*Book overview (German): [fyndling.de/rezepte/quellen/penot](https://fyndling.de/rezepte/quellen/penot/).*
+*Book overview: [fyndling.de/recipes/sources/penot](https://fyndling.de/recipes/sources/penot/).*

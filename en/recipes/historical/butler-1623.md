@@ -2,7 +2,7 @@
 title: Charles Butler, The Feminine Monarchie (England (Hampshire; printed in London), 1623)
 description: 5 mead recipes from Butler, 1623, with notes for mead makers
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -119,16 +119,16 @@ As soon as it is boiled enough, take it from the fire, and set it a-cooling: the
 #### Notes
 
 - ***gallons*:** Butler does not say which gallon he means: the wine gallon held about 3.8 litres, the ale gallon about 4.6 litres.
-- ***Mede / Methæglen / Hydromel*:** Butler's division: hydromel or meth is the general term, Mede the weaker and Methæglen the stronger sort (see [but-004](https://fyndling.de/recipes/but-004/)). Ludwig (1706) translates _mead_ as “meth, ein honigtranck” (a honey drink). Both words remain in the text.
+- ***Mede / Methæglen / Hydromel*:** Butler's division: hydromel or meth is the general term, Mede the weaker and Methæglen the stronger sort (see [but-004](https://fyndling.de/rezepte/but-004/)). Ludwig (1706) translates _mead_ as “meth, ein honigtranck” (a honey drink). Both words remain in the text.
 - ***two-pence*:** An English coin worth two pence. Butler uses its width to measure how far the egg should project from the must; for the stronger Methæglen he names the groat or sixpence.
 - ***Mathias de Lobel*:** Butler calls him “the learned Phyſitian”. Gerard's _Herball_ (1633) lists Matthias Lobel as co-author of the _Stirpium Adversaria nova_, London 1570.
 - ***Ana / drammes*:** _Ana_ means “of each an equal amount”. The dram (_dram_) is, according to Phillips (1658), “the eighth part of an ounce”.
-- ***Clenſieue / Tapwaze*:** The clensieve, through which the must runs from the dregs into the boiling vessel, and the bundle of straw in front of the tap hole, which filters when the must is drawn off. Butler compares the two in a footnote to the previous paragraph ([but-001](https://fyndling.de/recipes/but-001/)): the clensieve is to the tapwaze as, with honey, the straining bag is to the sieve.
+- ***Clenſieue / Tapwaze*:** The clensieve, through which the must runs from the dregs into the boiling vessel, and the bundle of straw in front of the tap hole, which filters when the must is drawn off. Butler compares the two in a footnote to the previous paragraph ([but-001](https://fyndling.de/rezepte/but-001/)): the clensieve is to the tapwaze as, with honey, the straining bag is to the sieve.
 - ***Boorne*:** Butler's word for the water in the mixture. Halliwell (1846) lists _bourn_ as a brook and, from that, as water.
 
 #### Brewing notes
 
-**What is it?** Butler's Mede, the weaker of his two sorts of hydromel. The must is either the washing water from the second part of the combs (see [but-001](https://fyndling.de/recipes/but-001/)) or water with clean honey. It is brought to strength, boiled three times with skimming, spiced, left to ferment in the vat and then filled into the barrel. Butler describes the stronger Methæglen immediately afterwards ([but-004](https://fyndling.de/recipes/but-004/)); what becomes of the Mede when it turns sour is in [but-003](https://fyndling.de/recipes/but-003/).
+**What is it?** Butler's Mede, the weaker of his two sorts of hydromel. The must is either the washing water from the second part of the combs (see [but-001](https://fyndling.de/rezepte/but-001/)) or water with clean honey. It is brought to strength, boiled three times with skimming, spiced, left to ferment in the vat and then filled into the barrel. Butler describes the stronger Methæglen immediately afterwards ([but-004](https://fyndling.de/rezepte/but-004/)); what becomes of the Mede when it turns sour is in [but-003](https://fyndling.de/rezepte/but-003/).
 
 **The egg test.** The mixed must is tested when everything is together, that is, before boiling. An egg floats higher in dense honey water; for ordinary Mede a piece the width of a two-pence should project. If that is not enough, coarse honey is added. Butler gives no density. For the Methæglen he demands more: a groat or sixpence.
 

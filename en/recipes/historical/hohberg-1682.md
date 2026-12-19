@@ -2,7 +2,7 @@
 title: Wolf Helmhard von Hohberg, Georgica Curiosa (Lower Austria (printed in Nuremberg), 1682)
 description: 5 mead recipes from Hohberg, 1682, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -309,7 +309,7 @@ Assumptions: the ratio counts, not the size of the kettle. In the weight reading
 
 #### Commentary
 
-Hohberg names his source: “Herr de Serres”. The passage is in the eighth book of Olivier de Serres' _Théâtre d'agriculture_ (1605 edition), there as an [artificial malvasia](https://fyndling.de/recipes/ser-010/) “non faite auec des Raiſins, mais auec du Miel”. Hohberg translates closely, but puts his Achtering in place of the pinte and omits the honey of Narbonne, as well as Serres' wine varieties “blanc, muſcat ou autre”. The lukewarm filling becomes in his version a filling once cooled, the “ius de houblon” becomes a decoctum, and the “ſouuent” (often) when topping up is missing. Serres' closing promise that the drink never spoils he renders more briefly: it remains unchanged in its quality.
+Hohberg names his source: “Herr de Serres”. The passage is in the eighth book of Olivier de Serres' _Théâtre d'agriculture_ (1605 edition), there as an [artificial malvasia](https://fyndling.de/rezepte/ser-010/) “non faite auec des Raiſins, mais auec du Miel”. Hohberg translates closely, but puts his Achtering in place of the pinte and omits the honey of Narbonne, as well as Serres' wine varieties “blanc, muſcat ou autre”. The lukewarm filling becomes in his version a filling once cooled, the “ius de houblon” becomes a decoctum, and the “ſouuent” (often) when topping up is missing. Serres' closing promise that the drink never spoils he renders more briefly: it remains unchanged in its quality.
 
 ### Improve spoiled mead or wine with a small cask of brandy
 

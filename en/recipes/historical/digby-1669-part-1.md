@@ -2,7 +2,7 @@
 title: Kenelm Digby, The Closet Opened (London, 1669), part 1 of 5
 description: 21 mead recipes from Digby, 1669, with notes for mead makers
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -1387,7 +1387,7 @@ This quantity took up about 12 l (three gallons) of honey; therefore be sure to 
 
 **What is it?** A metheglin, that is, a mead flavoured with herbs and spices, made in three stages: first an herbal decoction, then the honey according to the egg test, and last ale barm and a bag of spices in the cask.
 
-**Twice on the fire.** For the first boiling only herbs, seeds and mace are in the water, for an hour. This is the only time given in the recipe. By straining, the herbs are removed before the honey goes in. For the second boiling Digby gives no time, only the clean skimming. Lady Hungerford describes the same sequence in her later version of the [white metheglin](https://fyndling.de/recipes/dig-002/).
+**Twice on the fire.** For the first boiling only herbs, seeds and mace are in the water, for an hour. This is the only time given in the recipe. By straining, the herbs are removed before the honey goes in. For the second boiling Digby gives no time, only the clean skimming. Lady Hungerford describes the same sequence in her later version of the [white metheglin](https://fyndling.de/rezepte/dig-002/).
 
 **The egg test.** The honey goes into the milk-warm decoction until the egg floats. “At least” makes the breadth of a sixpence a minimum. The about 12 l (three gallons) in the final sentence are an empirical figure from one batch; the decision is made with the egg. That is why Digby advises having about 16 l (four gallons) in readiness. The egg should be clean, because it goes into the batch.
 

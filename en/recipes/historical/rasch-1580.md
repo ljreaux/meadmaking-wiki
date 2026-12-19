@@ -2,7 +2,7 @@
 title: Johann Rasch, Wine Book (Weinbuch), Vienna / Munich, c. 1580
 description: 7 mead recipes from Rasch, c. 1580, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -180,7 +180,7 @@ In general the effects of mead are these: it quenches thirst and also serves in 
 
 **Spices first, then the honey.** The spices first boil alone in the water; the honey is added only after the first boiling down. It is already purified beforehand; this entry mentions no separate skimming, unlike the basic method. Whether the nutmeg stays whole is left open by the word order; the parallel of 1543 cuts everything small.
 
-**Does it ferment?** Rasch does not say here, but what is probably meant is a mead for drinking straight away. “In der eyl” means quick preparation; cask, yeast and waiting time are absent. For immediate use Rasch lets the mead boil only briefly and wait for no “auff kein vergieren” ([mead for immediate drinking](https://fyndling.de/recipes/ras-078/)), and this decoction is thin enough for that: with half a pound of honey to one and a half Maß it stays well below a must that is left to ferment (see the figures below). Ryff stores and ferments only the decoction that boils “biß er kläberig würt”; whoever wants to drink it fresh must not boil it down “nit zůdick einſieden” ([mead or honey water](https://fyndling.de/recipes/ryf-039/)).
+**Does it ferment?** Rasch does not say here, but what is probably meant is a mead for drinking straight away. “In der eyl” means quick preparation; cask, yeast and waiting time are absent. For immediate use Rasch lets the mead boil only briefly and wait for no “auff kein vergieren” ([mead for immediate drinking](https://fyndling.de/rezepte/ras-078/)), and this decoction is thin enough for that: with half a pound of honey to one and a half Maß it stays well below a must that is left to ferment (see the figures below). Ryff stores and ferments only the decoction that boils “biß er kläberig würt”; whoever wants to drink it fresh must not boil it down “nit zůdick einſieden” ([mead or honey water](https://fyndling.de/rezepte/ryf-039/)).
 
 **Nutmeg.** Nutmeg is poisonous in larger quantities. Rasch takes one nut for the whole decoction; it should not be more.
 

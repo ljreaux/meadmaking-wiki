@@ -2,7 +2,7 @@
 title: Kenelm Digby, The Closet Opened (London, 1669), part 2 of 5
 description: 21 mead recipes from Digby, 1669, with notes for mead makers
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -482,7 +482,7 @@ The heading follows directly on Lady Morice's mead, and both women remain withou
 #### Notes
 
 - ***Gallon*:** English measure of capacity, in German Gallone. Digby does not say which gallon he means: the wine gallon held about 3.8 litres, the ale gallon about 4.6 litres. Here this cancels out, because honey and water are given in the same measure.
-- ***White Meath*:** Digby does not explain the adjective here. In the [Excellent White Meathe](https://fyndling.de/recipes/dig-017/) he compares the colour to white wine.
+- ***White Meath*:** Digby does not explain the adjective here. In the [Excellent White Meathe](https://fyndling.de/rezepte/dig-017/) he compares the colour to white wine.
 - ***Sweet-bryar*:** Sweet-briar (Rosa rubiginosa). The leaves are meant, not the fruits. Not blackberry.
 - ***Penyroyal*:** Pennyroyal (Mentha pulegium). It contains pulegone and is considered unsafe today; when recreating the recipe it is better to leave it out and to mark this as a variation.
 - ***bear an Egge*:** The egg test: a raw egg must float in the liquid. Unlike in many of his recipes, Digby here gives no coin measure for how far it should protrude.
@@ -494,13 +494,13 @@ The heading follows directly on Lady Morice's mead, and both women remain withou
 
 **What is it?** A mead whose flavouring comes from a herb water and a bag of spices in the cask. Digby names no authority and does not explain the adjective “white” here.
 
-**The boiling out.** The herbs first steep cold, then boil in ever new waters until they barely colour them any more. Only the last water, which stands on the herbs for another 24 hours, is used further. The text does not say how often the water is changed; the [sister recipe](https://fyndling.de/recipes/dig-072/) names three or four times. Digby gives no reason. That discarding the strongly coloured waters keeps the mead pale is only a conjecture that fits the title.
+**The boiling out.** The herbs first steep cold, then boil in ever new waters until they barely colour them any more. Only the last water, which stands on the herbs for another 24 hours, is used further. The text does not say how often the water is changed; the [sister recipe](https://fyndling.de/rezepte/dig-072/) names three or four times. Digby gives no reason. That discarding the strongly coloured waters keeps the mead pale is only a conjecture that fits the title.
 
 **The honey.** The text has two yardsticks: the egg test, here without a coin measure, and at the end the proportion of about 1 l (a quart) of honey to about 4 l (a gallon). Working it through is manual work, not yet fermentation; Digby names no tool.
 
 **The clarifying.** Egg white and shells boil along; the bag afterwards holds back what has collected. Digby gives no reason for the step.
 
-**The fermentation.** The text names barm only for the case that the mead is to be drunk presently. The [sister recipe](https://fyndling.de/recipes/dig-072/) states the purpose openly: “If you would have it work, that you may drink of it presently”, and has egg white, barm and flour beaten together. In the [Countess of Dorset](https://fyndling.de/recipes/dig-055/)'s recipe the mixture goes into the cask. Where the fermentation would come from without this addition and how long it lasts, Digby does not say.
+**The fermentation.** The text names barm only for the case that the mead is to be drunk presently. The [sister recipe](https://fyndling.de/rezepte/dig-072/) states the purpose openly: “If you would have it work, that you may drink of it presently”, and has egg white, barm and flour beaten together. In the [Countess of Dorset](https://fyndling.de/rezepte/dig-055/)'s recipe the mixture goes into the cask. Where the fermentation would come from without this addition and how long it lasts, Digby does not say.
 
 **For mead makers: the numbers**
 
@@ -518,7 +518,7 @@ Assumptions: honey and herb water are in the same system of measure (a quart is 
 
 #### Commentary
 
-The method recurs several times in Digby's volume: in the [Countess of Dorset](https://fyndling.de/recipes/dig-055/)'s recipe, in a [longer version of the same name](https://fyndling.de/recipes/dig-072/) and in a [further “Receipt”](https://fyndling.de/recipes/dig-083/), there with herb lists of over a dozen plants. This version manages with five herbs.
+The method recurs several times in Digby's volume: in the [Countess of Dorset](https://fyndling.de/rezepte/dig-055/)'s recipe, in a [longer version of the same name](https://fyndling.de/rezepte/dig-072/) and in a [further “Receipt”](https://fyndling.de/rezepte/dig-083/), there with herb lists of over a dozen plants. This version manages with five herbs.
 
 ### Sir William Paston's Mead with Rosemary and Bay
 

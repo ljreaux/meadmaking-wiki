@@ -2,7 +2,7 @@
 title: Alsatian household book (Wolfenbüttel, Cod. Guelf. 16.17 Aug. 4°), Probably Strasbourg, 2nd quarter of the 15th century
 description: One mead recipe from Alsatian Household Book, 2nd quarter of the 15th century, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -53,11 +53,11 @@ And take 2 Lot of white ginger and chop it small, 4 Lot of cinnamon, 1 Lot of cl
 
 **What is it?** A cherry wine enriched with honey: half an Ohm of honey is boiled, skimmed after cooling and poured into one Ohm of cherry wine. The mixture stands for a day in the tub and is stirred through, then goes into the cask and is stirred there once or twice a day for fourteen days. At the end the text names ginger, cinnamon and cloves with their quantities.
 
-**Juice or wine?** What the cherry wine is before the honey goes in remains open. In the parallel [d792-002](https://fyndling.de/recipes/d792-002/) the fresh, unfermented cherry juice is likewise called _kirswin_; in that case cherry juice would be meant here, which is only to become wine with the honey. An already finished cherry wine that is sweetened afterwards is equally possible. The text does not mention fermentation, yeast or an end to the batch. Present-day knowledge on this: only the honey is boiled, the cherry juice or cherry wine stays raw. Its yeasts therefore stay alive, and the daily stirring keeps the heavy honey in the liquid and brings air to the yeast.
+**Juice or wine?** What the cherry wine is before the honey goes in remains open. In the parallel [d792-002](https://fyndling.de/rezepte/d792-002/) the fresh, unfermented cherry juice is likewise called _kirswin_; in that case cherry juice would be meant here, which is only to become wine with the honey. An already finished cherry wine that is sweetened afterwards is equally possible. The text does not mention fermentation, yeast or an end to the batch. Present-day knowledge on this: only the honey is boiled, the cherry juice or cherry wine stays raw. Its yeasts therefore stay alive, and the daily stirring keeps the heavy honey in the liquid and brings air to the yeast.
 
 **The froth.** The text has the honey boil and skims off the froth only once the honey has cooled (“los in donoch erkalten vnd wurf denne den schum her abe”, let it cool afterwards and then throw the froth off).
 
-**The spices.** Two Lot of white ginger, chopped small, four Lot of cinnamon and one Lot of cloves are at the end of the entry, with no instruction on when or where they go. The parallels [d792-002](https://fyndling.de/recipes/d792-002/) and [ras-090](https://fyndling.de/recipes/ras-090/) hang the same spices in a little bag in the cask; for this entry that is plausible, but not attested.
+**The spices.** Two Lot of white ginger, chopped small, four Lot of cinnamon and one Lot of cloves are at the end of the entry, with no instruction on when or where they go. The parallels [d792-002](https://fyndling.de/rezepte/d792-002/) and [ras-090](https://fyndling.de/rezepte/ras-090/) hang the same spices in a little bag in the cask; for this entry that is plausible, but not attested.
 
 **For mead makers: the numbers**
 
@@ -77,7 +77,7 @@ Assumptions: honey and cherry wine are measured in the same measure, so the size
 
 #### Commentary
 
-The only drink entry in the book: a cherry wine enriched with honey that has been boiled and skimmed, and spiced with ginger, cinnamon and cloves. The same procedure is in the household and medical book of Cod. Donaueschingen 792 ([d792-002](https://fyndling.de/recipes/d792-002/)), with the same proportion of one part honey to two parts cherry juice and with ginger, cinnamon and cloves in a little bag in the cask; there the fresh, unfermented juice is already called _kirswin_. Also related are the cherry wine with honey and spice bags in Rasch's wine book ([ras-090](https://fyndling.de/recipes/ras-090/)) and the sour cherry wine with liquid honey in the Salzburg physician's book ([sb1-004](https://fyndling.de/recipes/sb1-004/)). Unlike these, the entry does not say when the spices are added.
+The only drink entry in the book: a cherry wine enriched with honey that has been boiled and skimmed, and spiced with ginger, cinnamon and cloves. The same procedure is in the household and medical book of Cod. Donaueschingen 792 ([d792-002](https://fyndling.de/rezepte/d792-002/)), with the same proportion of one part honey to two parts cherry juice and with ginger, cinnamon and cloves in a little bag in the cask; there the fresh, unfermented juice is already called _kirswin_. Also related are the cherry wine with honey and spice bags in Rasch's wine book ([ras-090](https://fyndling.de/rezepte/ras-090/)) and the sour cherry wine with liquid honey in the Salzburg physician's book ([sb1-004](https://fyndling.de/rezepte/sb1-004/)). Unlike these, the entry does not say when the spices are added.
 
 ### Credits
 

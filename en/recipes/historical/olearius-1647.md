@@ -1,22 +1,24 @@
 ---
-title: Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (account printed in Schleswig-Holstein), 1647
+title: Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (report from Schleswig-Holstein), 1647
 description: One mead recipe from Olearius, 1647, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
 ---
 
-## Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (account printed in Schleswig-Holstein), 1647
+## Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (report from Schleswig-Holstein), 1647
 
 (translated by u/ralfv)
 
 *New to these? Read the [introduction](/recipes/historical) first: it explains what is left out on purpose and what the yeast of the time could do.*
 
-**Source:** Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (account printed in Schleswig-Holstein), 1647.
+**Source:** Adam Olearius, Travels to Muscovy and Persia (Newe Orientalische Reise), Moscow (report from Schleswig-Holstein), 1647.
 
 **Language:** Early New High German (northern German printers' language, Schleswig 1647)
+
+Three preparations from Moscow in Adam Olearius' account of the Holstein embassy to Persia, Schleswig 1647: caviar from sturgeon roe with pepper and onions, cold roast with cucumber, vinegar and cucumber brine against the hangover, and raspberry mead started with toasted bread spread with yeast, together with blackberry and cherry mead and the simpler “Leſchmeeth”.
 
 This page has one mead recipe.
 
@@ -98,6 +100,6 @@ The recipe came to England in 1662 through John Davies' translation of the trave
 
 ### Credits
 
-Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the digital copy of the Bern University Library. The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
+Translations, notes and commentary: fyndling.de (CC BY-NC-SA 4.0). Transcription: fyndling.de, from the Bern University Library digitised copy. The original-language text is not reproduced on this page beyond short quotations in the notes; each recipe links to it next to the scan.
 
-*Book overview (German): [fyndling.de/rezepte/quellen/olearius](https://fyndling.de/rezepte/quellen/olearius/).*
+*Book overview: [fyndling.de/recipes/sources/olearius](https://fyndling.de/recipes/sources/olearius/).*

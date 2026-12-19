@@ -2,7 +2,7 @@
 title: Szymon Syreński, Herbal (Zielnik), Kraków, 1613
 description: 9 mead recipes from Syreniusz, 1613, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -77,7 +77,7 @@ When this has been poured into a suitable vessel, hang the spices named above in
 
 **Bag.** Into the vessel hang the spices named above with spikenard, camphor and water lily flower. “Cut fine” is at the end of the series and applies at least to the water lily flower; whether also to everything else, the sentence leaves open. When the bag comes out again, Syreniusz does not say.
 
-**Before the yeast.** Syreniusz goes from the rose water directly to vessel, bag and yeast; he says nothing of cooling. An English grain-decoction mead in the corpus ([ms550-004](https://fyndling.de/recipes/ms550-004/)) expressly puts the yeast only into the cooled decoction (“cum infrigidatum fuerit”). Modern note: yeast dies in hot must.
+**Before the yeast.** Syreniusz goes from the rose water directly to vessel, bag and yeast; he says nothing of cooling. An English grain-decoction mead in the corpus ([ms550-004](https://fyndling.de/rezepte/ms550-004/)) expressly puts the yeast only into the cooled decoction (“cum infrigidatum fuerit”). Modern note: yeast dies in hot must.
 
 **Fermentation and racking.** The beer yeast is meant to hasten fermentation, “so that it ferments faster”. After it has finished fermenting, the mead is drawn off into another vessel, the first is rinsed, and the mead is poured back. This separates it from the lees; it is not a second fermentation. How long it ferments is not stated.
 
@@ -103,7 +103,7 @@ Syreniusz's Zielnik herbarzem, printed in Kraków in 1613, is a herbal. The mead
 
 The list of ingredients is a dip into the apothecary's shop of the period: the four cold seeds, which Tabernaemontanus 1588 names together as seeds “von Melonen”, pumpkins, cucumbers and “Citrullen”, plus white poppy, three kinds of sandalwood, the water lily flower, which Knapski lists as the apothecaries' “Nenufar”, camphor and Indian spikenard. Syreniusz himself describes the spikenard in the first book as Indian, one sort of which is called Gangetic after the Ganges, separate from the Celtic, and he warns that forgers sometimes sold it soaked in water (“w wodzie wymoczony”). Lemery 1698 likewise separates the “Nardus Indica” from the Celtic. The plant is identified today as Nardostachys jatamansi; Flückiger 1891 gives as its home especially the “nordindischen Alpen” (northern Indian Alps), that is, the Himalaya.
 
-Knapski's Polish-Latin Thesaurus of 1643 appeals several times to Syreniusz for plant names (“Dynie Sirenio”, “Syt miodowy/ Siren.”): his usage has entered the dictionary. An independent English mead in the corpus, [ms550-004](https://fyndling.de/recipes/ms550-004/), follows essentially the same course: boil barley and wheat in water, skim, strain, add honey, set with yeast, spice as an addition.
+Knapski's Polish-Latin Thesaurus of 1643 appeals several times to Syreniusz for plant names (“Dynie Sirenio”, “Syt miodowy/ Siren.”): his usage has entered the dictionary. An independent English mead in the corpus, [ms550-004](https://fyndling.de/rezepte/ms550-004/), follows essentially the same course: boil barley and wheat in water, skim, strain, add honey, set with yeast, spice as an addition.
 
 ### Fennel mead from fennel root or seed
 
@@ -128,7 +128,7 @@ From the root alone it is made like this: take about 6.6 l (three Garniec) of pu
 
 - ***Miod / ábo Sytá miodowa*:** Two names for the honey drink. Linde 1807 explains “syta” as honey dissolved in water, “Honigwaſſer, Honigtrank” (honey water, honey drink), and quotes Spiczyński: “Miód przasny, albo syta”, unfermented mead or syta. Here the drink is fermented, so it is mead. The Latin marginal title “Mulsa foeniculata” takes the scholars’ word: Knapski 1643 places “Miód pity” alongside “Hydromeli”, “Melicraton” and “Aqua mulſa”.
 - ***Kopru Włoſkiego*:** Literally “Italian dill”; what is meant is **fennel**. Linde 1807 after Kluk: “Kopr Wloſki, Walaſki, foeniculum, der Fenchel” (fennel); the ordinary Kopr without an epithet is dill in his work. Jungmann likewise lists the Czech “wlaský kopr” as “gemeiner Fenchel” (common fennel), and the marginal title says “foeniculata”.
-- ***gárnce*:** Garniec is a Polish measure of capacity of four quarts (Linde 1807 under “Kwarta”: “Cztery kwarty maią czynić garniec”). As in [syr-001](https://fyndling.de/recipes/syr-001/), we calculate with the Kraków Garniec of the 16th century of about 2.2 l (Szymański 2001, after the Polish Wikipedia) and with the Kraków pound of about 406 g (Doursther 1840). Three Garniec of honey are then about 6.6 l, twenty-four Garniec of water about 53 l, two pounds of root about 810 g. With the larger Garniec of 3.8 l, which Doursther gives for his own time, it would be about 11 l of honey and 91 l of water; the proportion remains the same.
+- ***gárnce*:** Garniec is a Polish measure of capacity of four quarts (Linde 1807 under “Kwarta”: “Cztery kwarty maią czynić garniec”). As in [syr-001](https://fyndling.de/rezepte/syr-001/), we calculate with the Kraków Garniec of the 16th century of about 2.2 l (Szymański 2001, after the Polish Wikipedia) and with the Kraków pound of about 406 g (Doursther 1840). Three Garniec of honey are then about 6.6 l, twenty-four Garniec of water about 53 l, two pounds of root about 810 g. With the larger Garniec of 3.8 l, which Doursther gives for his own time, it would be about 11 l of honey and 91 l of water; the proportion remains the same.
 - ***wykiſnać*:** From “wykisnąć”. Linde 1807: to run foaming out of the cask, “iako kiedy miód lub wino robi” (as when mead or wine works), in German “herausgähren, übergähren” (to ferment out, to ferment over); “wykisieć” means “völlig ausgähren” (to ferment out completely). What is meant is fermentation, not turning sour.
 
 #### Brewing notes
@@ -137,9 +137,9 @@ From the root alone it is made like this: take about 6.6 l (three Garniec) of pu
 
 **Twenty-four Garniec.** Honey and water stand in the proportion of one to eight. That “cztery dwádźieśćia” means twenty-four is supported by Syreniusz’s own “przez cztery dwadzieścia godzin” for twenty-four hours (see reading).
 
-**The root boils with it.** Unlike in the fennel wines on the same page, where the root lies in the must, here it boils in the honey water and stays behind when it is strained. Whether it is fresh or dried and how it is cut up, the text does not say; the following mead ([syr-081](https://fyndling.de/recipes/syr-081/)) takes dried, cut root.
+**The root boils with it.** Unlike in the fennel wines on the same page, where the root lies in the must, here it boils in the honey water and stays behind when it is strained. Whether it is fresh or dried and how it is cut up, the text does not say; the following mead ([syr-081](https://fyndling.de/rezepte/syr-081/)) takes dried, cut root.
 
-**Boiling down.** “Do połowice wárza”: everything boils together until half is left. The only sign of the end is the quantity in the cauldron; Syreniusz gives no time. He says nothing here about skimming, unlike in [syr-001](https://fyndling.de/recipes/syr-001/) and in the following mead.
+**Boiling down.** “Do połowice wárza”: everything boils together until half is left. The only sign of the end is the quantity in the cauldron; Syreniusz gives no time. He says nothing here about skimming, unlike in [syr-001](https://fyndling.de/rezepte/syr-001/) and in the following mead.
 
 **Yeast and fermentation.** The beer yeast is added “to make it go faster”; the text takes fermenting out alone for granted. How large the spoons are, it does not say, nor whether the liquor cools beforehand (see reading). It names no vessel, fermentation time or racking. Modern note: yeast dies in hot must; let it cool beforehand.
 
@@ -159,9 +159,9 @@ Assumptions: honey and water in the same measure, three to twenty-four; so the c
 
 #### Commentary
 
-The mead is in Syreniusz’s chapter on Italian fennel, on the same page as two fennel wines made from must and before a second fennel mead with burnet saxifrage and pepper ([syr-081](https://fyndling.de/recipes/syr-081/)). Right after the preparation Syreniusz lists what the mead is good for: a very useful drink for coughs, good for heavy breathing and other complaints of the chest. This is the claim of the herbal in the thinking of its time, not a statement of effect.
+The mead is in Syreniusz’s chapter on Italian fennel, on the same page as two fennel wines made from must and before a second fennel mead with burnet saxifrage and pepper ([syr-081](https://fyndling.de/rezepte/syr-081/)). Right after the preparation Syreniusz lists what the mead is good for: a very useful drink for coughs, good for heavy breathing and other complaints of the chest. This is the claim of the herbal in the thinking of its time, not a statement of effect.
 
-It shares with the barley mead in the fourth book ([syr-001](https://fyndling.de/recipes/syr-001/)) the formula for the yeast: there “A iżby rychley wykiſł / ze dwie łyżce piwnych drożdży”, here “To żeby rychley było / zádáia mu piwnych drożdży z łyżek dwie”, both times beer yeast, to make it go faster. An English mead in Digby ([dig-042](https://fyndling.de/recipes/dig-042/)) independently takes the same course: fennel roots boil in the honey water, and the liquor is started with beer yeast.
+It shares with the barley mead in the fourth book ([syr-001](https://fyndling.de/rezepte/syr-001/)) the formula for the yeast: there “A iżby rychley wykiſł / ze dwie łyżce piwnych drożdży”, here “To żeby rychley było / zádáia mu piwnych drożdży z łyżek dwie”, both times beer yeast, to make it go faster. An English mead in Digby ([dig-042](https://fyndling.de/rezepte/dig-042/)) independently takes the same course: fennel roots boil in the honey water, and the liquor is started with beer yeast.
 
 ### Fennel mead with pimpernel and pepper
 
@@ -183,14 +183,14 @@ It shares with the barley mead in the fourth book ([syr-001](https://fyndling.de
 
 #### Notes
 
-- ***Drudzy ten miod*:** “Others make this mead like this”: what is meant is the fennel mead immediately before ([syr-080](https://fyndling.de/recipes/syr-080/)), headed “Miod / ábo Sytá miodowa z Kopru Włoſkiego”. The numeral “2.” is written in the margin.
+- ***Drudzy ten miod*:** “Others make this mead like this”: what is meant is the fennel mead immediately before ([syr-080](https://fyndling.de/rezepte/syr-080/)), headed “Miod / ábo Sytá miodowa z Kopru Włoſkiego”. The numeral “2.” is written in the margin.
 - ***gárncy / łotow*:** Kraków measures, calculated as for the barley mead in this book: the Garniec at about 2.2 l (for the Kraków Garniec of the 16th century Szymański 2001, according to the Polish Wikipedia, gives 2.18 to 2.26 litres), at four quarts according to Linde 1807 (“Cztery kwarty maią czynić garniec”); the Lot at about 12.7 g, one thirty-second of the Kraków pound of about 406 g (Doursther 1840). Sixteen Garniec are thus about 35 l, one and a half Garniec about 3.3 l. Doursther's 3.8 l for the Kraków Garniec applies to his own time. All values are approximations.
 - ***Kopru Włoſkiego*:** Literally “Italian dill”; _koper_ alone is dill. Linde 1807 lists “Kopr Włoski, Wałaski” as _foeniculum_, “der Fenchel” (after Kluk), as does Veleslavín's Czech dictionary (“Kopr wlaský … Fenchel”). The dried root and the seed are used.
 - ***Biedrzeńcu*:** The _biedrzeniec_ is the pimpernel: Knapski 1643 places it under _Pimpinella_, Linde 1807 gives “pimpinella … die Pimpinelle”. Syreniusz describes several kinds and, separately, a black pimpernel (“Biedrzeniec Czarny”, chapter 20). “White” can refer to the root or can distinguish this pimpernel from the black one; the text does not say which kind exactly is meant.
 
 #### Brewing notes
 
-**What is it?** A fennel mead made in two boils. First boil fennel root, fennel seed, pimpernel root and two kinds of pepper in water and strain the liquor. The honey goes into this spice liquor, and all of it boils down by half, skimming. Then the mead ferments out and is stored. The first version ([syr-080](https://fyndling.de/recipes/syr-080/)) boils honey, water and fennel root in a single boil, with more honey in proportion: three Garniec to twenty-four, here one and a half to sixteen.
+**What is it?** A fennel mead made in two boils. First boil fennel root, fennel seed, pimpernel root and two kinds of pepper in water and strain the liquor. The honey goes into this spice liquor, and all of it boils down by half, skimming. Then the mead ferments out and is stored. The first version ([syr-080](https://fyndling.de/rezepte/syr-080/)) boils honey, water and fennel root in a single boil, with more honey in proportion: three Garniec to twenty-four, here one and a half to sixteen.
 
 **Two boils.** For the first boil Syreniusz gives neither time nor degree of reduction. The roots are only cut up, the pepper coarsely crushed; the text mentions no bag, and the straining suggests that everything boils loose in the water. The measure “do połowice wywrzenia”, reduced by half, comes after the addition of the honey and, going by the sequence of the sentence, applies to the boil with honey; whatever evaporates in the first boil comes on top of this. The first version has the same end point (“do połowice wárza”). Skimming is done “diligently” during the second boil. The text names no time; the only end point is the quantity in the kettle.
 
@@ -212,7 +212,7 @@ Assumptions: the calculation uses one and a half Garniec of honey and sixteen Ga
 
 #### Commentary
 
-The paragraph is in the chapter on fennel (_Kopr Włoski_) in the first part of the herbal, directly after a first fennel mead ([syr-080](https://fyndling.de/recipes/syr-080/)). The marginal numeral “2.” counts it as the second version, and “Drudzy” (others) sets it beside the first as the practice of others. Compared with the first version, pimpernel root and two kinds of pepper are added, and the spices are boiled out in a separate boil before the honey goes in. After the recipe Syreniusz gives a list of ailments for which he recommends the mead as a drink, first of all cold in the chest and lungs; that is the dietetics of his time and no longer part of the recipe.
+The paragraph is in the chapter on fennel (_Kopr Włoski_) in the first part of the herbal, directly after a first fennel mead ([syr-080](https://fyndling.de/rezepte/syr-080/)). The marginal numeral “2.” counts it as the second version, and “Drudzy” (others) sets it beside the first as the practice of others. Compared with the first version, pimpernel root and two kinds of pepper are added, and the spices are boiled out in a separate boil before the honey goes in. After the recipe Syreniusz gives a list of ailments for which he recommends the mead as a drink, first of all cold in the chest and lungs; that is the dietetics of his time and no longer part of the recipe.
 
 ### Spiced anise wine with honey and sugar, fermented in must (second method)
 
@@ -259,7 +259,7 @@ The hard things and the seeds are pounded coarsely, then mixed with the honey an
 
 **Must and fermentation.** “Moszcz” is, according to Linde 1807, grape juice before fermentation (“Niżeli likwor winny kisać zaczyna, moszczem go … nazywamy”), and the chapter deals with wine. The text does not mention yeast; must ferments by itself. Honey and sugar go into the cask before the must and ferment with it. The end sign is “gdy wykiśnie”, when it has finished fermenting (Linde: “völlig ausgähren”); Syreniusz gives no duration.
 
-**Drawing off.** “Stoczyć w ine naczynie” means to draw the wine off into another vessel, as with the barley mead [syr-001](https://fyndling.de/recipes/syr-001/); sediment, spices and shavings stay in the small cask. Syreniusz writes “może”, one can: drawing off is optional.
+**Drawing off.** “Stoczyć w ine naczynie” means to draw the wine off into another vessel, as with the barley mead [syr-001](https://fyndling.de/rezepte/syr-001/); sediment, spices and shavings stay in the small cask. Syreniusz writes “może”, one can: drawing off is optional.
 
 **The spices.** Fennel, dill, pennyroyal, thyme (the Italian Szmer) and ammi provide seeds; added to these are cinnamon, cardamom or grains of paradise, cubebs, white ginger, Indian nard, galangal, long and ordinary pepper. “The hard things and the seeds” are pounded coarsely, that is, everything except honey and sugar.
 
@@ -267,7 +267,7 @@ The hard things and the seeds are pounded coarsely, then mixed with the honey an
 
 #### Commentary
 
-Syreniusz gives two methods for anise wine and says himself how they differ: the first is “very simple and easy”, and Emperor Constantine also writes about it in the eighth book, fifth chapter; this second is “more laborious, made up of many other things”. In print it follows the first without a paragraph break, only the marginal note “2. Drugi sposob” separates it. The purposes for which the wine is to be “kept” follow immediately as medical indications: this wine warms and strengthens the cold stomach and warms all the intestines. That is Syreniusz's medical teaching; the wine is a store for these uses. The series of spices with cubebs, cardamom, grains of paradise, galangal and long pepper is known to the corpus from German spiced wines of the same period ([chu-150](https://fyndling.de/recipes/chu-150/), [ryf-047](https://fyndling.de/recipes/ryf-047/)). There, however, the spices hang in a bag in boiled must; here they ferment loose with honey and sugar in raw must.
+Syreniusz gives two methods for anise wine and says himself how they differ: the first is “very simple and easy”, and Emperor Constantine also writes about it in the eighth book, fifth chapter; this second is “more laborious, made up of many other things”. In print it follows the first without a paragraph break, only the marginal note “2. Drugi sposob” separates it. The purposes for which the wine is to be “kept” follow immediately as medical indications: this wine warms and strengthens the cold stomach and warms all the intestines. That is Syreniusz's medical teaching; the wine is a store for these uses. The series of spices with cubebs, cardamom, grains of paradise, galangal and long pepper is known to the corpus from German spiced wines of the same period ([chu-150](https://fyndling.de/rezepte/chu-150/), [ryf-047](https://fyndling.de/rezepte/ryf-047/)). There, however, the spices hang in a bag in boiled must; here they ferment loose with honey and sugar in raw must.
 
 ### Anise mead, with the aniseed scattered into the boiled mead or boiled beforehand in the water
 
@@ -296,15 +296,15 @@ Anise mead.
 
 **First method: anise in the boiled mead.** The anise is crushed coarsely and scattered into the “freshly boiled” mead. What is boiled is the honey boiled with water, that is, the honey water before fermentation; “odwarzyć” means to boil (Linde 1807). The anise then lies in the must while it ferments out. Whether the liquid is still hot or already cooled at that point, the text does not say.
 
-**Second method: anise in the water.** The anise is boiled first in the water, and the honey is then dissolved in this water. Here the flavour enters the mead by way of the water. Whether the seeds are strained off afterwards or ferment along with it, the text leaves open in both methods (see reading). The same method, with chickpeas, roots and dried fruit and with quantities, is described by the following paragraph ([syr-087](https://fyndling.de/recipes/syr-087/)).
+**Second method: anise in the water.** The anise is boiled first in the water, and the honey is then dissolved in this water. Here the flavour enters the mead by way of the water. Whether the seeds are strained off afterwards or ferment along with it, the text leaves open in both methods (see reading). The same method, with chickpeas, roots and dried fruit and with quantities, is described by the following paragraph ([syr-087](https://fyndling.de/rezepte/syr-087/)).
 
-**Fermentation.** Syreniusz names no yeast and no duration; “wykiśieć” means to ferment out. In the barley mead ([syr-001](https://fyndling.de/recipes/syr-001/)) he adds beer yeast only “so that it ferments faster”, so for him fermentation without any additive is the normal case. Modern note: a boiled mixture is sterile; if no yeast is added, fermentation can only come from the air, the vessel or the cask wood.
+**Fermentation.** Syreniusz names no yeast and no duration; “wykiśieć” means to ferment out. In the barley mead ([syr-001](https://fyndling.de/rezepte/syr-001/)) he adds beer yeast only “so that it ferments faster”, so for him fermentation without any additive is the normal case. Modern note: a boiled mixture is sterile; if no yeast is added, fermentation can only come from the air, the vessel or the cask wood.
 
 **Practice.** Modern note, not in Syreniusz: those who recreate it usually add a mead or wine yeast to the cooled must and separate the seeds at the latest when racking off. A mead that is still fermenting builds up pressure in a tightly closed vessel; it is closed only when fermentation has settled.
 
 #### Commentary
 
-A short paragraph from the anise section of the second book. On the same page it is preceded by two anise wines (syr-084, syr-085) and followed by a second, fully detailed anise mead ([syr-087](https://fyndling.de/recipes/syr-087/)) and an anise decoction for people who do not drink wine (syr-088). The paragraph does not describe a single recipe but a type: mead can be flavoured with anise as with other herbs, and the execution is left to the individual; quantities are given only by the following paragraph. The Latin marginal title “Mulsa anisata” sets the learned name beside the Polish “miód”. With “rozsycić”, to dissolve honey in water to make mead, Syreniusz uses a word from the Polish mead vocabulary that also appears in Mleczko's mead instructions ([mle-002](https://fyndling.de/recipes/mle-002/)). The paragraph is followed in Syreniusz by a list of the effects (“Skutki”) of this mead.
+A short paragraph from the anise section of the second book. On the same page it is preceded by two anise wines (syr-084, syr-085) and followed by a second, fully detailed anise mead ([syr-087](https://fyndling.de/rezepte/syr-087/)) and an anise decoction for people who do not drink wine (syr-088). The paragraph does not describe a single recipe but a type: mead can be flavoured with anise as with other herbs, and the execution is left to the individual; quantities are given only by the following paragraph. The Latin marginal title “Mulsa anisata” sets the learned name beside the Polish “miód”. With “rozsycić”, to dissolve honey in water to make mead, Syreniusz uses a word from the Polish mead vocabulary that also appears in Mleczko's mead instructions ([mle-002](https://fyndling.de/rezepte/mle-002/)). The paragraph is followed in Syreniusz by a list of the effects (“Skutki”) of this mead.
 
 ### Aniseed mead with chickpeas, roots, plums and sour cherries
 
@@ -339,13 +339,13 @@ Take about 50 g (four Lot) aniseed, about 25 g (two Lot) black chickpeas, dried 
 
 #### Brewing notes
 
-**What is it?** An aniseed mead made in two decoctions. First aniseed, chickpeas, four roots and the fruits are boiled out in the water, then the honey goes into the strained decoction, which is boiled down gently simmering and skimmed; after that the mead ferments in the small cask. The heading calls this an “other” preparation (Linde 1807: “inakszy”, of a different kind): in the paragraph before ([syr-086](https://fyndling.de/recipes/syr-086/)) Syreniusz has the aniseed either sprinkled into the boiled mead or boiled beforehand in the water in which the honey is dissolved. Here this second way is carried out with quantities and extended by further ingredients.
+**What is it?** An aniseed mead made in two decoctions. First aniseed, chickpeas, four roots and the fruits are boiled out in the water, then the honey goes into the strained decoction, which is boiled down gently simmering and skimmed; after that the mead ferments in the small cask. The heading calls this an “other” preparation (Linde 1807: “inakszy”, of a different kind): in the paragraph before ([syr-086](https://fyndling.de/rezepte/syr-086/)) Syreniusz has the aniseed either sprinkled into the boiled mead or boiled beforehand in the water in which the honey is dissolved. Here this second way is carried out with quantities and extended by further ingredients.
 
-**The ingredients.** “Koper włoski”, Italian dill, is fennel, as in [syr-012](https://fyndling.de/recipes/syr-012/); the dried root is called for, not the seed. The “thunder root” is not a plant of its own but a second name for asparagus (see reading). Whether “dried” applies only to the sour cherries or also to the plums, the sentence leaves open (see reading). Everything is chopped and coarsely pounded, not ground.
+**The ingredients.** “Koper włoski”, Italian dill, is fennel, as in [syr-012](https://fyndling.de/rezepte/syr-012/); the dried root is called for, not the seed. The “thunder root” is not a plant of its own but a second name for asparagus (see reading). Whether “dried” applies only to the sour cherries or also to the plums, the sentence leaves open (see reading). Everything is chopped and coarsely pounded, not ground.
 
 **Two decoctions.** The first decoction runs until twenty-four half-Garniec remain of thirty-two half-Garniec of water, that is, until a quarter has boiled away. It is strained before the honey: the solid ingredients do not boil in the honey decoction. The second decoction runs “zlekká”, gently, and is skimmed “co napilniey”, as diligently as possible; Linde 1807 under “szumować” records precisely this skimming of honey (“Miód prasny na wolnym ogniu odszumować”). Syreniusz gives two end points which do not quite coincide: “down to half” and “until only six Garniec remain”. Twenty-four half-Garniec of decoction and six quarts of honey together make fifty-four quarts; half would be twenty-seven, six Garniec are twenty-four quarts. He reckons roughly; he gives no time.
 
-**Fermentation without yeast.** After the second straining the mead goes into the small cask, and Syreniusz says only “dáć mu wykiſnać”, let it ferment out. He names no yeast here, unlike in the barley mead ([syr-001](https://fyndling.de/recipes/syr-001/)), where he adds beer yeast “so that it ferments faster”. The text does not say anything about cooling before filling or about the length of fermentation. Modern note: a boiled decoction is sterile; without added yeast the fermentation comes from the air, the vessel or the cask wood, and wild yeasts often stop early.
+**Fermentation without yeast.** After the second straining the mead goes into the small cask, and Syreniusz says only “dáć mu wykiſnać”, let it ferment out. He names no yeast here, unlike in the barley mead ([syr-001](https://fyndling.de/rezepte/syr-001/)), where he adds beer yeast “so that it ferments faster”. The text does not say anything about cooling before filling or about the length of fermentation. Modern note: a boiled decoction is sterile; without added yeast the fermentation comes from the air, the vessel or the cask wood, and wild yeasts often stop early.
 
 **For mead makers: the figures**
 
@@ -364,9 +364,9 @@ Assumptions: One Garniec has four quarts (Linde 1807 under “Kwarta”: “Czte
 
 #### Commentary
 
-The paragraph is in the second book of the herbal, in the chapter on aniseed (pp. 410-412), between the aniseed wine, which Syreniusz prepares in two ways, and an aniseed decoction for those who do not drink wine. It follows the short paragraph on aniseed mead ([syr-086](https://fyndling.de/recipes/syr-086/)), which gives little more than a hint, and supplies a method with quantities. The framework is the same as in the barley mead of the fourth book ([syr-001](https://fyndling.de/recipes/syr-001/)): a decoction, strained, honey added, boiled down to six Garniec and diligently skimmed. Only the yeast is missing here. After the method Syreniusz gives the effects of the drink; they belong to medicine and are not given here.
+The paragraph is in the second book of the herbal, in the chapter on aniseed (pp. 410-412), between the aniseed wine, which Syreniusz prepares in two ways, and an aniseed decoction for those who do not drink wine. It follows the short paragraph on aniseed mead ([syr-086](https://fyndling.de/rezepte/syr-086/)), which gives little more than a hint, and supplies a method with quantities. The framework is the same as in the barley mead of the fourth book ([syr-001](https://fyndling.de/rezepte/syr-001/)): a decoction, strained, honey added, boiled down to six Garniec and diligently skimmed. Only the yeast is missing here. After the method Syreniusz gives the effects of the drink; they belong to medicine and are not given here.
 
-An English mead in the corpus, [dig-099](https://fyndling.de/recipes/dig-099/) from Kenelm Digby's collection (1669), takes essentially the same path: roots, including parsley and fennel root, are first boiled in water and taken out again, then the honey is boiled with it. The two texts do not depend on each other.
+An English mead in the corpus, [dig-099](https://fyndling.de/rezepte/dig-099/) from Kenelm Digby's collection (1669), takes essentially the same path: roots, including parsley and fennel root, are first boiled in water and taken out again, then the honey is boiled with it. The two texts do not depend on each other.
 
 ### Dill mead with pepper
 
@@ -427,7 +427,7 @@ Assumptions: the ratio of honey to water does not depend on the size of the quar
 
 Syreniusz's Kräuterbuch treats garden dill, “Kopr ogrodny / ſwoyſki”, in a chapter of its own. The mead appears there after two dill wines and before a dill oil. Right after the recipe the print lists what it is meant to help against: old coughs, a cold chest, which it “warms”, a lung blocked with phlegm, shortness of breath and complaints in the belly. This is Syreniusz's claim in the thinking of his time, and the small evening dose fits it.
 
-The dill mead shares its method with other meads of the book. In the barley mead ([syr-001](https://fyndling.de/recipes/syr-001/)) too, a decoction is first boiled down by a third before honey is added, boiled down and skimmed; there Syreniusz adds beer yeast, here he names none. In the aniseed mead with roots and dried fruit a spice decoction with honey is boiled down by half, and there too the same measure appears, the “pułgárncowka”.
+The dill mead shares its method with other meads of the book. In the barley mead ([syr-001](https://fyndling.de/rezepte/syr-001/)) too, a decoction is first boiled down by a third before honey is added, boiled down and skimmed; there Syreniusz adds beer yeast, here he names none. In the aniseed mead with roots and dried fruit a spice decoction with honey is boiled down by half, and there too the same measure appears, the “pułgárncowka”.
 
 ### Parsley wine with rue and honey
 
@@ -499,21 +499,21 @@ This is used as a drink for difficult urination; it drives out the urine powerfu
 
 #### Notes
 
-- ***ſytá miodowa*:** Syta is honey water, honey mixed with water, as in the barley mead [syr-001](https://fyndling.de/recipes/syr-001/); Knapski 1643 refers from “Syt miodowy” to “Miód pity” and gives “Hydromeli” for it. The heading places it beside mead. This mead, however, is made up in wine; the text does not mention water.
-- ***Spiki Celtyckiey*:** The Celtic nard. Linde 1807 lists “Spika Celtycka, kozłek, Celtischer Spicanard” (citing Syreniusz himself), Jungmann 1836 “nardus celtica … die celtische Narde, valeriana celtica”, and the Schwäbisches Wörterbuch records “Spica celtica” for Valeriana celtica in the botanist Harder (1576-94). Today the plant is called true speik, a valerian that Lexers Kärntner Wörterbuch lists among the Alpine herbs. It is not the Indian nard of the barley mead [syr-001](https://fyndling.de/recipes/syr-001/).
+- ***ſytá miodowa*:** Syta is honey water, honey mixed with water, as in the barley mead [syr-001](https://fyndling.de/rezepte/syr-001/); Knapski 1643 refers from “Syt miodowy” to “Miód pity” and gives “Hydromeli” for it. The heading places it beside mead. This mead, however, is made up in wine; the text does not mention water.
+- ***Spiki Celtyckiey*:** The Celtic nard. Linde 1807 lists “Spika Celtycka, kozłek, Celtischer Spicanard” (citing Syreniusz himself), Jungmann 1836 “nardus celtica … die celtische Narde, valeriana celtica”, and the Schwäbisches Wörterbuch records “Spica celtica” for Valeriana celtica in the botanist Harder (1576-94). Today the plant is called true speik, a valerian that Lexers Kärntner Wörterbuch lists among the Alpine herbs. It is not the Indian nard of the barley mead [syr-001](https://fyndling.de/rezepte/syr-001/).
 - ***M[…]rrhy*:** In the print there is a gap after the M; one letter cannot be read. The surviving letters “…rrhy” and the series of apothecary drugs make myrrh certain; Linde 1807: “Mirra, Mira … Myrrhen”.
 - ***bárełe*:** Linde 1807 lists “Baryła, Bareła” as “ein Faß, eine Dritteltonne” and cites for it “Garnców w baryle dwadzieścia i cztéry”, twenty-four Garniec in the barrel. Whether Syreniusz has a barrel of this size in mind, he does not say.
-- ***łotow / gárncy / kwart*:** Kraków measures, reckoned as in the barley mead [syr-001](https://fyndling.de/recipes/syr-001/): the Lot at about 12.7 g, one thirty-second of the Kraków pound of about 406 g (Doursther 1840; Linde 1807: “Trzydzieści i dwa loty ma mieć ieden funt”); the Garniec at about 2.2 l (for the Kraków Garniec of the 16th century Szymański 2001, after the Polish Wikipedia, gives 2.18 to 2.26 l), the quart as its quarter (Linde 1807: “Cztery kwarty maią czynić garniec”) at about 0.55 l. The honey is measured by volume, not weighed. Doursther gives 3.8 l for Kraków, the Garniec of his own time.
+- ***łotow / gárncy / kwart*:** Kraków measures, reckoned as in the barley mead [syr-001](https://fyndling.de/rezepte/syr-001/): the Lot at about 12.7 g, one thirty-second of the Kraków pound of about 406 g (Doursther 1840; Linde 1807: “Trzydzieści i dwa loty ma mieć ieden funt”); the Garniec at about 2.2 l (for the Kraków Garniec of the 16th century Szymański 2001, after the Polish Wikipedia, gives 2.18 to 2.26 l), the quart as its quarter (Linde 1807: “Cztery kwarty maią czynić garniec”) at about 0.55 l. The honey is measured by volume, not weighed. Doursther gives 3.8 l for Kraków, the Garniec of his own time.
 
 #### Brewing notes
 
-**What is it?** A mead that Syreniusz gives in the chapter on parsley, directly after the parsley wine ([syr-147](https://fyndling.de/recipes/syr-147/)). Unlike the other meads of the book, the honey is not boiled in water but made up in wine: the coarsely pounded seeds and drugs go loose into the barrel with wood shavings, wine is poured over them, honey is added, and the whole ferments out. Nothing is boiled. Syreniusz gives the drink for difficult urination.
+**What is it?** A mead that Syreniusz gives in the chapter on parsley, directly after the parsley wine ([syr-147](https://fyndling.de/rezepte/syr-147/)). Unlike the other meads of the book, the honey is not boiled in water but made up in wine: the coarsely pounded seeds and drugs go loose into the barrel with wood shavings, wine is poured over them, honey is added, and the whole ferments out. Nothing is boiled. Syreniusz gives the drink for difficult urination.
 
 **Pounded coarsely.** “Z miazſzá przetlukáia” we understand as “pound coarsely”: Linde 1807 gives “miąższo” as “grubo … dick, grob” (see reading). The seeds are thus broken up, not pounded fine.
 
-**The seeds.** From the parsley Syreniusz takes well-ripened seeds, and from the burnet saxifrage likewise the seeds; in the fennel mead [syr-081](https://fyndling.de/recipes/syr-081/) and the anise mead [syr-087](https://fyndling.de/recipes/syr-087/) it is the root. Ammi is the apothecary's ammi. Celtic nard and myrrh are apothecary drugs.
+**The seeds.** From the parsley Syreniusz takes well-ripened seeds, and from the burnet saxifrage likewise the seeds; in the fennel mead [syr-081](https://fyndling.de/rezepte/syr-081/) and the anise mead [syr-087](https://fyndling.de/rezepte/syr-087/) it is the root. Ammi is the apothecary's ammi. Celtic nard and myrrh are apothecary drugs.
 
-**Shavings and barrel.** The small shavings are of ash or hazel wood (Knapski 1643: “Jésion/ Fraxinus”) and lie loose in the barrel with the seeds; there is no mention of a bag. Syreniusz gives no purpose; in the spiced anise wine [syr-085](https://fyndling.de/recipes/syr-085/) too, ash wood goes into the barrel without explanation.
+**Shavings and barrel.** The small shavings are of ash or hazel wood (Knapski 1643: “Jésion/ Fraxinus”) and lie loose in the barrel with the seeds; there is no mention of a bag. Syreniusz gives no purpose; in the spiced anise wine [syr-085](https://fyndling.de/rezepte/syr-085/) too, ash wood goes into the barrel without explanation.
 
 **Wine and honey.** To six Garniec of wine, that is twenty-four quarts, come six quarts of honey: four parts wine to one part honey, measured by the same volume, together a good 16 l. The text does not mention water, nor yeast, and it does not say which wine it means.
 
@@ -525,7 +525,7 @@ This is used as a drink for difficult urination; it drives out the urine powerfu
 
 #### Commentary
 
-Syreniusz's Zielnik herbarzem, printed in Kraków in 1613, is a herbal; this mead is in the article on parsley, among its medicinal effects. Directly before it Syreniusz reports parsley wine after Dioscorides and “Konstantin” ([syr-147](https://fyndling.de/recipes/syr-147/)); he gives the mead without naming a source. His heading follows the formula of the mead entries of the book (“Miod / ábo Sytá miodowa z Kopru Włoſkiego”, [syr-080](https://fyndling.de/recipes/syr-080/)), but where the others boil honey in water, here he makes it up in wine. The ingredients are the seeds of three umbellifers and two apothecary drugs, Celtic nard and myrrh. Syreniusz intends the drink for difficult urination; that it drives out the urine “powerfully and forcefully” is his statement within the medicine of his time, not an effect recognised today.
+Syreniusz's Zielnik herbarzem, printed in Kraków in 1613, is a herbal; this mead is in the article on parsley, among its medicinal effects. Directly before it Syreniusz reports parsley wine after Dioscorides and “Konstantin” ([syr-147](https://fyndling.de/rezepte/syr-147/)); he gives the mead without naming a source. His heading follows the formula of the mead entries of the book (“Miod / ábo Sytá miodowa z Kopru Włoſkiego”, [syr-080](https://fyndling.de/rezepte/syr-080/)), but where the others boil honey in water, here he makes it up in wine. The ingredients are the seeds of three umbellifers and two apothecary drugs, Celtic nard and myrrh. Syreniusz intends the drink for difficult urination; that it drives out the urine “powerfully and forcefully” is his statement within the medicine of his time, not an effect recognised today.
 
 ### Credits
 

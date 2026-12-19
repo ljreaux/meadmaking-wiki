@@ -2,7 +2,7 @@
 title: Christoph Wirsung, Medicine Book (Arzneibuch), Heidelberg (Electoral Palatinate), 1568
 description: 5 mead recipes from Wirsung, 1568, in English translation
 published: true
-date: 2026-12-19T19:46:01.869Z
+date: 2026-12-19T22:01:37.528Z
 tags: historical
 editor: markdown
 dateCreated: 2026-12-19T19:46:01.869Z
@@ -164,7 +164,7 @@ Then add ½ pound of clarified honey and boil until about 1½ Maß remain.
 
 **What is it?** A quickly boiled mead: nutmeg and cinnamon boil in the water until a third has boiled away, then clarified honey is added, and the liquid keeps boiling until about one and a half Maß remain. Wirsung gives no time; the end is recognised by the quantity.
 
-**First the spices, then the honey.** The spices first boil alone in the water; the honey is added only after the first boiling down. It is already clarified; this entry mentions no separate skimming, unlike the ordinary [mead](https://fyndling.de/recipes/wir-002/) before it. Whether the nutmeg stays whole, the sentence leaves open: “klein geschnitten” comes after the cinnamon.
+**First the spices, then the honey.** The spices first boil alone in the water; the honey is added only after the first boiling down. It is already clarified; this entry mentions no separate skimming, unlike the ordinary [mead](https://fyndling.de/rezepte/wir-002/) before it. Whether the nutmeg stays whole, the sentence leaves open: “klein geschnitten” comes after the cinnamon.
 
 **Does it ferment?** Wirsung mentions no fermentation, no cask and no waiting time. The entry ends with the second boiling down; “in der eyl” means the quick preparation.
 
@@ -174,7 +174,7 @@ Then add ½ pound of clarified honey and boil until about 1½ Maß remain.
 
 #### Commentary
 
-Wirsung places this quick version directly after the ordinary [mead](https://fyndling.de/recipes/wir-002/) of his section. The sentence appears almost word for word in Rasch's Weinbuch ([Mead in a hurry](https://fyndling.de/recipes/ras-080/)); there the virtues of mead follow immediately, whereas in Wirsung they come only after two further honey drinks at the end of the section ([Virtues of mead](https://fyndling.de/recipes/wir-005/)). It is almost the same in the Churer Kochbuch too ([Another mead, to make in a hurry](https://fyndling.de/recipes/chu-409/)), there with “a little” cinnamon instead of two Lot. A similar method with other quantities and the honey measured by volume is already found in a Wolfenbüttel manuscript of 1543 ([Mead with nutmeg and cinnamon](https://fyndling.de/recipes/wo10-021/)).
+Wirsung places this quick version directly after the ordinary [mead](https://fyndling.de/rezepte/wir-002/) of his section. The sentence appears almost word for word in Rasch's Weinbuch ([Mead in a hurry](https://fyndling.de/rezepte/ras-080/)); there the virtues of mead follow immediately, whereas in Wirsung they come only after two further honey drinks at the end of the section ([Virtues of mead](https://fyndling.de/rezepte/wir-005/)). It is almost the same in the Churer Kochbuch too ([Another mead, to make in a hurry](https://fyndling.de/rezepte/chu-409/)), there with “a little” cinnamon instead of two Lot. A similar method with other quantities and the honey measured by volume is already found in a Wolfenbüttel manuscript of 1543 ([Mead with nutmeg and cinnamon](https://fyndling.de/rezepte/wo10-021/)).
 
 ### The Ancients' Honeycomb Mead with Coriander, Sage and Hops
 
@@ -211,9 +211,9 @@ Add prepared coriander, ½ pound, sage and hops, 1 handful of each. Let a third 
 
 **The combs.** Pressing them out in lukewarm water releases the honey from the comb. Present-day knowledge on this: beeswax melts only well above hand warmth, and in lukewarm water it stays solid. During boiling, wax remnants and sediment rise as scum; the “diligent” skimming removes them.
 
-**Prepared coriander.** Wirsung does not say here how the coriander is prepared. The herbals of his time steep the seed in vinegar or wine, and Hohberg in 1682 describes the whole step for a mead with hops, coriander and sage: 24 hours in wine vinegar, dried again, pounded in a mortar ([hoh-002](https://fyndling.de/recipes/hoh-002/)). According to Wirsung's own explanation in the chapter on weights and measures, the pound is the common one of 32 Lot; where he means the lighter apothecaries' pound, he writes 12 ounces instead.
+**Prepared coriander.** Wirsung does not say here how the coriander is prepared. The herbals of his time steep the seed in vinegar or wine, and Hohberg in 1682 describes the whole step for a mead with hops, coriander and sage: 24 hours in wine vinegar, dried again, pounded in a mortar ([hoh-002](https://fyndling.de/rezepte/hoh-002/)). According to Wirsung's own explanation in the chapter on weights and measures, the pound is the common one of 32 Lot; where he means the lighter apothecaries' pound, he writes 12 ounces instead.
 
-**Does it ferment?** Wirsung mentions neither fermentation nor yeast here, unlike with the common [mead](https://fyndling.de/recipes/wir-002/) before it. Standing covered for 3 days and the small cask suggest fermentation, but it is not documented. The brew has been boiled; if it ferments, the yeast comes from the air or from the wood of the cask. How long it lies in the cask before it is drunk is not stated.
+**Does it ferment?** Wirsung mentions neither fermentation nor yeast here, unlike with the common [mead](https://fyndling.de/rezepte/wir-002/) before it. Standing covered for 3 days and the small cask suggest fermentation, but it is not documented. The brew has been boiled; if it ferments, the yeast comes from the air or from the wood of the cask. How long it lies in the cask before it is drunk is not stated.
 
 **The spices in the cask.** Valerian, cinnamon, cloves, nutmeg and mace are not boiled with it; they are hung in the small cask, without quantities. Wirsung does not say how; a bag is the obvious form, and Hohberg does it that way too.
 
@@ -221,7 +221,7 @@ Add prepared coriander, ½ pound, sage and hops, 1 handful of each. Let a third 
 
 #### Commentary
 
-Wirsung appeals to “the ancients” (die Alten) but names no source. The drink is in the mead section between the quick mead ([wir-003](https://fyndling.de/recipes/wir-003/)) and a sage and marjoram drink introduced with “Ein andrer” (another) ([wir-005](https://fyndling.de/recipes/wir-005/)). The combination of hops, coriander and sage with spices hung in the cask recurs a good hundred years later in Hohberg (cf. [hoh-002](https://fyndling.de/recipes/hoh-002/)), there made from honey and water instead of combs; this does not show a dependence.
+Wirsung appeals to “the ancients” (die Alten) but names no source. The drink is in the mead section between the quick mead ([wir-003](https://fyndling.de/rezepte/wir-003/)) and a sage and marjoram drink introduced with “Ein andrer” (another) ([wir-005](https://fyndling.de/rezepte/wir-005/)). The combination of hops, coriander and sage with spices hung in the cask recurs a good hundred years later in Hohberg (cf. [hoh-002](https://fyndling.de/rezepte/hoh-002/)), there made from honey and water instead of combs; this does not show a dependence.
 
 ### Sage and marjoram honey drink, with browned honey if desired
 
@@ -255,7 +255,7 @@ Here at the front, on leaf 27 D, there is a laxative mead that is good for child
 
 #### Brewing notes
 
-**What is it?** A boiled honey drink: clarified honey, water, sage and marjoram, and if desired a small stick of cinnamon, boiled gently in a glazed pot and skimmed. Wirsung presents it as “Ein andrer” (Another) after the [honeycomb mead of the ancients](https://fyndling.de/recipes/wir-004/). He gives no quantities: honey as much as you like, water as you please, the herbs according to the taste you want.
+**What is it?** A boiled honey drink: clarified honey, water, sage and marjoram, and if desired a small stick of cinnamon, boiled gently in a glazed pot and skimmed. Wirsung presents it as “Ein andrer” (Another) after the [honeycomb mead of the ancients](https://fyndling.de/rezepte/wir-004/). He gives no quantities: honey as much as you like, water as you please, the herbs according to the taste you want.
 
 **The browned honey.** Whoever wants the drink brown boils two or three spoonfuls of honey separately and stirs constantly, “biß es ſtarck wirt”. Wirsung gives no sign of colour or time, only the aim: brown. Taken off the fire, water is added, “ſo pfauſet es auff”: the hot honey foams and hisses up. Then it goes in with the rest of the drink, and the herbs are strained out.
 
@@ -267,7 +267,7 @@ Here at the front, on leaf 27 D, there is a laxative mead that is good for child
 
 #### Commentary
 
-With “Ein andrer” (Another) Wirsung closes the series of honey drinks in his mead section (book VIII, ch. 11, §7) after the [honeycomb mead of the ancients](https://fyndling.de/recipes/wir-004/) and appends the general virtues of mead and two cross-references. Raschs Weinbuch has the paragraph on the virtues almost word for word, but straight after the [Quick mead](https://fyndling.de/recipes/ras-080/), without the sage and marjoram drink and without the reference to leaf 27; where Wirsung writes “Glaichſucht”, Rasch has “Geelſucht”, jaundice. Rasch also knows honey heated separately for colouring, there one Maß of honey per Eimer, quenched with the boiled mead instead of water (cf. [Mead with rose buds, browned honey and bay berries](https://fyndling.de/recipes/ras-112/)). Glauber in 1660 boils all the honey down thick and brown before it is fermented (cf. [Mead from honey boiled down brown](https://fyndling.de/recipes/gla-005/)).
+With “Ein andrer” (Another) Wirsung closes the series of honey drinks in his mead section (book VIII, ch. 11, §7) after the [honeycomb mead of the ancients](https://fyndling.de/rezepte/wir-004/) and appends the general virtues of mead and two cross-references. Raschs Weinbuch has the paragraph on the virtues almost word for word, but straight after the [Quick mead](https://fyndling.de/rezepte/ras-080/), without the sage and marjoram drink and without the reference to leaf 27; where Wirsung writes “Glaichſucht”, Rasch has “Geelſucht”, jaundice. Rasch also knows honey heated separately for colouring, there one Maß of honey per Eimer, quenched with the boiled mead instead of water (cf. [Mead with rose buds, browned honey and bay berries](https://fyndling.de/rezepte/ras-112/)). Glauber in 1660 boils all the honey down thick and brown before it is fermented (cf. [Mead from honey boiled down brown](https://fyndling.de/rezepte/gla-005/)).
 
 ### Credits
 
