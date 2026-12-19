@@ -40,7 +40,7 @@ These were written for people who already made mead or wine every year. They ski
 - **Hand temperature.** "Until you can bear your hand in it" is the pitching temperature. Warm, not hot. It shows up in several of these texts, always right before the yeast goes in.
 - **The egg test.** One Bavarian recipe adds water to the honey until a fresh egg floats and shows above the surface. That's the period hydrometer. Very roughly, an egg starts to show somewhere around 1.070 to 1.100, depending on the egg. It's a crude test, but it's a test, and it tells you people cared about strength. Nobody could put a number on sugar or alcohol before the hydrometer and the Oechsle scale came along in the 18th and 19th centuries.
 - **Measures.** A *Maß* (measure), *Viertel* (quarter), *som* or *fuder* differed from town to town. Don't hunt for the exact litre value; the ratio is what matters, and it's in the text. Where the size of a unit is known roughly, the Notes say so.
-- **Hops.** [Hops turn up in 23 of these recipes](#hopped-meads), long before anyone talked about IBUs. Mostly as a bittering and keeping herb, the way you'd use them in beer.
+- **Hops.** Hops turn up in [quite a few of these recipes](#hopped-meads), long before anyone talked about IBUs. Mostly as a bittering and keeping herb, the way you'd use them in beer.
 - **Colour.** [A few recipes](#bochets-and-browned-honey) boil part of the honey until it's red or brown and add it to the mead for colour. That's the same idea as a bochet, just used as a colouring.
 
 ### The yeast: cellar yeast, not "wait and see"
@@ -109,13 +109,13 @@ How to read the translations:
 
 ### Find a mead by style
 
-All 239 recipes, sorted by style and then by date. Each recipe is listed once, under its main style; hopped meads and meads with browned honey get a second listing in their own sections. Where a recipe sits between two styles, a short note says where else it could go. The links lead straight to the recipe on its book page.
+All 246 recipes, sorted by style and then by date. Each recipe is listed once, under its main style; hopped meads and meads with browned honey get a second listing in their own sections. Where a recipe sits between two styles, a short note says where else it could go. The links lead straight to the recipe on its book page.
 
-**Jump to:** [Traditional meads](#traditional-meads) (44) · [Metheglins](#metheglins) (147) · [Melomels](#melomels) (22) · [Pyments](#pyments) (9) · [Braggots](#braggots) (8) · [Bochets and browned honey](#bochets-and-browned-honey) (5) · [Hopped meads](#hopped-meads) (23) · [Odd ones and techniques](#odd-ones-and-techniques) (7) · [Book by book](#book-by-book)
+**Jump to:** [Traditional meads](#traditional-meads) (45) · [Metheglins](#metheglins) (151) · [Melomels](#melomels) (24) · [Pyments](#pyments) (9) · [Braggots](#braggots) (8) · [Bochets and browned honey](#bochets-and-browned-honey) (5) · [Hopped meads](#hopped-meads) (24) · [Odd ones and techniques](#odd-ones-and-techniques) (7) · [Book by book](#book-by-book)
 
 ### Traditional meads
 
-Honey, water and yeast. Some add toasted bread, an egg test, or spices only as an option. 44 recipes.
+Honey, water and yeast. Some add toasted bread, an egg test, or spices only as an option. 45 recipes.
 
 Date | Recipe | Source
 ---|---|---
@@ -162,11 +162,12 @@ c. 1650 | [Hydromel with a Yeast Toast](/recipes/historical/wellcome-ms-144-1650
 1669 | [Sir John Arundel's white mead](/recipes/historical/digby-1669-part-3#sir-john-arundels-white-mead) | Digby, London
 1669 | [Another sort of metheglin, honey to water 1:3](/recipes/historical/digby-1669-part-3#another-sort-of-metheglin-honey-to-water-13) · *black-currant variant for red mead* | Digby, London
 1669 | [Plain mead, water to honey 6:1 or 4:1](/recipes/historical/digby-1669-part-4#plain-mead-water-to-honey-61-or-41) | Digby, London
+1682 | [Mead in general: ingredients, preparation and temperament, with a reference to Penot](/recipes/historical/elsholtz-1682#mead-in-general-ingredients-preparation-and-temperament-with-a-reference-to-penot) | Elsholtz, Berlin
 1682 | [Brewing mead in the dog days](/recipes/historical/hohberg-1682#brewing-mead-in-the-dog-days) | Hohberg, Lower Austria
 
 ### Metheglins
 
-Herbs, spices or roots carry the recipe. 147 recipes.
+Herbs, spices or roots carry the recipe. 151 recipes.
 
 Plus **85 metheglins in Kenelm Digby's *The Closet Opened* (1669)**, too many to list here: [part 1](/recipes/historical/digby-1669-part-1) · [part 2](/recipes/historical/digby-1669-part-2) · [part 3](/recipes/historical/digby-1669-part-3) · [part 4](/recipes/historical/digby-1669-part-4) · [part 5](/recipes/historical/digby-1669-part-5).
 
@@ -235,6 +236,10 @@ c. 1650 | [A Receipt to Make Mead](/recipes/historical/wellcome-ms-144-1650#a-re
 1658 | [Metheglin made from many kinds of herbs with ale barm](/recipes/historical/compleat-cook-1658#metheglin-made-from-many-kinds-of-herbs-with-ale-barm) | Compleat Cook, London
 1670 | [Metheglin, brown or white](/recipes/historical/woolley-1670#metheglin-brown-or-white) · *red variant on ale wort* | Woolley, London
 1676 | [Metheglin with egg test and coarsely beaten spices](/recipes/historical/worlidge-1676#metheglin-with-egg-test-and-coarsely-beaten-spices) | Worlidge, England
+1682 | [Elecampane, zedoary and clove mead](/recipes/historical/elsholtz-1682#elecampane-zedoary-and-clove-mead) | Elsholtz, Berlin
+1682 | [Spiced mead after Lobelius (Medo Aromatites)](/recipes/historical/elsholtz-1682#spiced-mead-after-lobelius-medo-aromatites) | Elsholtz, Berlin
+1682 | [English herbal mead after Lobelius (Metheglin)](/recipes/historical/elsholtz-1682#english-herbal-mead-after-lobelius-metheglin) | Elsholtz, Berlin
+1682 | [Malvasia mead after Sala (Hydromel spirituosum)](/recipes/historical/elsholtz-1682#malvasia-mead-after-sala-hydromel-spirituosum) | Elsholtz, Berlin
 1682 | [Mead with hops, pickled coriander and sage](/recipes/historical/hohberg-1682#mead-with-hops-pickled-coriander-and-sage) | Hohberg, Lower Austria
 1682 | [Mead after the Bienenbüchlein, with hops and a spice bag](/recipes/historical/hohberg-1682#mead-after-the-bienenbüchlein-with-hops-and-a-spice-bag) | Hohberg, Lower Austria
 1682 | [Malvasia from honey (de Serres)](/recipes/historical/hohberg-1682#malvasia-from-honey-de-serres) | Hohberg, Lower Austria
@@ -249,7 +254,7 @@ c. 1690–1710 | [Mead with Aniseed, Fennel and Coriander](/recipes/historical/w
 
 ### Melomels
 
-Fruit or fruit juice: cherries, raspberries, black currants, quinces, raisins. 22 recipes.
+Fruit or fruit juice: cherries, raspberries, black currants, quinces, raisins. 24 recipes.
 
 Date | Recipe | Source
 ---|---|---
@@ -275,6 +280,8 @@ c. 1650 | [Mead with raisins and currants (1731)](/recipes/historical/wellcome-m
 1676 | [Raspberry mead of the Swedes and Russians, for drinking soon](/recipes/historical/worlidge-1676#raspberry-mead-of-the-swedes-and-russians-for-drinking-soon) | Worlidge, England
 1676 | [Raspberry Metheglin for Keeping](/recipes/historical/worlidge-1676#raspberry-metheglin-for-keeping) | Worlidge, England
 1676 | [Mead with raspberry aqua vitae and other fruit juices](/recipes/historical/worlidge-1676#mead-with-raspberry-aqua-vitae-and-other-fruit-juices) | Worlidge, England
+1682 | [Muscovite raspberry mead after Olearius](/recipes/historical/elsholtz-1682#muscovite-raspberry-mead-after-olearius) | Elsholtz, Berlin
+1682 | [Raisin mead with currants after Sala (Hydromel passulatum)](/recipes/historical/elsholtz-1682#raisin-mead-with-currants-after-sala-hydromel-passulatum) · *currants, that is small raisins* | Elsholtz, Berlin
 
 ### Pyments
 
@@ -321,7 +328,7 @@ c. 1580 | [Mead with rosebuds, browned honey and bay berries](/recipes/historica
 
 ### Hopped meads
 
-Hops in the recipe, from every style above. Most of them come from Russia, Poland-Lithuania, Scandinavia and the German lands. 23 recipes.
+Hops in the recipe, from every style above. Most of them come from Russia, Poland-Lithuania, Scandinavia and the German lands. 24 recipes.
 
 Date | Recipe | Source
 ---|---|---
@@ -343,6 +350,7 @@ c. 1650 | [Plain Mead from Raw Honey](/recipes/historical/domostroi-1650#plain-m
 c. 1650 | [Boyar mead, fed with Honigseim in the cask](/recipes/historical/domostroi-1650#boyar-mead-fed-with-honigseim-in-the-cask) | Domostroi, Russia
 1669 | [Mr. Webbe's Meath](/recipes/historical/digby-1669-part-1#mr-webbes-meath) | Digby, London
 1669 | [Mistress Hebden's Russian Mead](/recipes/historical/digby-1669-part-2#mistress-hebdens-russian-mead) | Digby, London
+1682 | [Mead in general: ingredients, preparation and temperament, with a reference to Penot](/recipes/historical/elsholtz-1682#mead-in-general-ingredients-preparation-and-temperament-with-a-reference-to-penot) | Elsholtz, Berlin
 1682 | [Mead with hops, pickled coriander and sage](/recipes/historical/hohberg-1682#mead-with-hops-pickled-coriander-and-sage) | Hohberg, Lower Austria
 1682 | [Mead after the Bienenbüchlein, with hops and a spice bag](/recipes/historical/hohberg-1682#mead-after-the-bienenbüchlein-with-hops-and-a-spice-bag) | Hohberg, Lower Austria
 1682 | [Malvasia from honey (de Serres)](/recipes/historical/hohberg-1682#malvasia-from-honey-de-serres) | Hohberg, Lower Austria
@@ -365,7 +373,7 @@ c. 1580 | [Mead buried in a bunged cask (Livonia)](/recipes/historical/rasch-158
 
 ### Book by book
 
-The same recipes, one page per book, in the order of the book. Each recipe comes with notes on old words, brewing notes and, for most of them (165 of 228), a table of rough starting gravities. Books in English keep their own wording, with modernized spelling and metric amounts added.
+The same recipes, one page per book, in the order of the book. Each recipe comes with notes on old words, brewing notes and, for most of them (170 of 235), a table of rough starting gravities. Books in English keep their own wording, with modernized spelling and metric amounts added.
 
 Date | Book | Mead recipes | Page
 ---|---|---|---
@@ -406,6 +414,7 @@ c. 1650 | Recipe book, Wellcome MS.144 | 6 | [page](/recipes/historical/wellcome
 1669 | Kenelm Digby, The Closet Opened | 101 | [part 1](/recipes/historical/digby-1669-part-1) · [part 2](/recipes/historical/digby-1669-part-2) · [part 3](/recipes/historical/digby-1669-part-3) · [part 4](/recipes/historical/digby-1669-part-4) · [part 5](/recipes/historical/digby-1669-part-5)
 1670 | Hannah Woolley, The Queen-like Closet | 1 | [page](/recipes/historical/woolley-1670)
 1676 | John Worlidge, Vinetum Britannicum | 5 | [page](/recipes/historical/worlidge-1676)
+1682 | Johann Sigismund Elsholtz, Diaeteticon | 7 | [page](/recipes/historical/elsholtz-1682)
 1682 | Wolf Helmhard von Hohberg, Georgica Curiosa | 5 | [page](/recipes/historical/hohberg-1682)
 from 1686 | Frances Springatt's recipe book, Wellcome MS.4683 | 3 | [page](/recipes/historical/springatt-ms-4683-1690)
 1695 | Johann Hermann von Neidenburg, The Livonian Countryman (Lieffländischer Landman) | 2 | [page](/recipes/historical/hermann-1695)
